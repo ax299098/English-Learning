@@ -943,8 +943,31 @@ $('delDayBtn').onclick = () => { const d = dayObj(ui.day); if (!d) return; if (!
   state.days = state.days.filter(x => x.day !== d.day); state.vocab = state.vocab.filter(v => v.day !== d.day); delete state.userAnswers['day' + d.day]; save(); ui.day = null; toast(`已刪除 Day ${d.day}`); render(); };
 $('resetBtn').onclick = () => { if (!confirmInline('resetBtn')) return; state = seedState(); save(); ui.day = null; prSel = null; toast('已重設為初始內容'); render(); };
 
+/* ---------------- sync: pull new lessons published in lessons.json ---------------- */
+// Adds days this device doesn't have yet. Never overwrites existing days or answers,
+// and never re-adds a day the user deleted (tracked in state.syncedDays).
+async function syncLessons(){
+  try {
+    const r = await fetch('lessons.json', { cache: 'no-cache' });
+    if (!r.ok) return;
+    const list = await r.json();
+    if (!Array.isArray(list)) return;
+    state.syncedDays = state.syncedDays || [];
+    const added = [];
+    list.forEach(o => {
+      const n = Number(o && o.day);
+      if (!n || state.syncedDays.includes(n)) return;
+      state.syncedDays.push(n);
+      if (!dayObj(n)) { importDay(o); added.push(n); }
+    });
+    save();
+    if (added.length) { ui.day = added[added.length - 1]; render(); toast(`已加入新課程：Day ${added.join('、')}`); }
+  } catch (e) {}
+}
+
 /* ---------------- init ---------------- */
 switchTab('lesson');
+syncLessons();
 if ('serviceWorker' in navigator && location.protocol === 'https:') navigator.serviceWorker.register('sw.js').catch(() => {});
 </script>
 </body>

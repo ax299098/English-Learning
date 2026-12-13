@@ -1,0 +1,96 @@
+[
+ {
+  "day": 10,
+  "date": "2026-12-14",
+  "shortTitle": "遠距與混合辦公",
+  "topic": "階段一：一般會話與時事（遠距工作與混合辦公新常態）",
+  "videoTitle": "Is Remote Work Good for Me?（Two Cents / PBS，約 7 分鐘，有英文字幕）",
+  "videoUrl": "https://www.youtube.com/watch?v=gtFYXBNgZzA",
+  "focus": "12 個遠距與混合辦公高頻字＋B1-B2 短文閱讀與 3 題小測驗（含 Day 2 盲區：feel 後接形容詞；get used to 後接 V-ing）",
+  "passage": "When the pandemic forced offices to close, millions of people learned to work from their kitchen tables. Several years later, many companies have settled on a hybrid model: employees spend two or three days in the office and work from home for the rest of the week.\n\nFor many workers, the biggest benefit is saying goodbye to a long commute. Instead of sitting in traffic for an hour, they can exercise, cook breakfast, or simply sleep a little longer. A flexible schedule also helps parents juggle work and family responsibilities, and some people say they are more productive at home because there are fewer interruptions.\n\nHowever, remote work has its downsides. Without colleagues around, some employees feel isolated, especially if they live alone. It can also be hard to switch off at the end of the day when your laptop is always on the dining table. That is why experts recommend that remote workers set boundaries, such as turning off notifications after 7 p.m.\n\nMany managers believe that some tasks still work better face-to-face. Brainstorming new ideas and training new staff are easier when people can collaborate in the same room. To stay connected, many teams touch base with a short video call every morning.\n\nWhether you love it or hate it, hybrid work seems here to stay, so most of us will simply have to get used to it.",
+  "hints": "settle on（決定採用）、downside（缺點）、interruption（打擾、中斷）、notification（通知）、brainstorm（腦力激盪）、here to stay（會一直存在下去）",
+  "readingQ": "根據短文，專家建議在家工作的人怎麼做，才不會下班後還放不下工作？請說出文中舉的例子。",
+  "readingAns": "專家建議要 set boundaries（設立界線），例如晚上 7 點以後關掉通知（turning off notifications after 7 p.m.）。",
+  "blankPrompt": "Thanks to a shorter __________, I have more time in the morning, but it took me a while to __________ working without my colleagues around.",
+  "blankAnswers": [
+   "commute",
+   "get used to"
+  ],
+  "outputPrompt": "請翻譯：「在家工作幫我省下通勤時間，但有時候我會覺得很孤立，所以我每週會和同事面對面見一次。」",
+  "outputSample": "Working from home saves me commuting time, but sometimes I feel isolated, so I meet my colleagues face-to-face once a week.",
+  "vocab": [
+   {
+    "word": "commute",
+    "meaning": "n./v. 通勤",
+    "collocation": "a long commute / a daily commute / commute to work",
+    "example": "My daily commute takes about 40 minutes by MRT."
+   },
+   {
+    "word": "hybrid",
+    "meaning": "adj. 混合的（進辦公室＋遠距）",
+    "collocation": "hybrid work / a hybrid schedule / a hybrid model",
+    "example": "Our company switched to a hybrid schedule last year."
+   },
+   {
+    "word": "flexible",
+    "meaning": "adj. 有彈性的",
+    "collocation": "flexible hours / a flexible schedule",
+    "example": "Flexible hours let me avoid the morning rush."
+   },
+   {
+    "word": "productive",
+    "meaning": "adj. 有效率的、有生產力的",
+    "collocation": "stay productive / a productive day",
+    "example": "I'm most productive in the morning, so I do the hardest tasks first."
+   },
+   {
+    "word": "isolated",
+    "meaning": "adj. 孤立的、與人隔絕的",
+    "collocation": "feel isolated / socially isolated",
+    "example": "Working alone at home all week can make people feel isolated."
+   },
+   {
+    "word": "set boundaries",
+    "meaning": "phr. 設立界線",
+    "collocation": "set boundaries at work / set clear boundaries with your boss",
+    "example": "I set boundaries by not answering work emails on weekends."
+   },
+   {
+    "word": "face-to-face",
+    "meaning": "adj./adv. 面對面（的）",
+    "collocation": "a face-to-face meeting / talk face-to-face",
+    "example": "Some problems are much easier to solve face-to-face."
+   },
+   {
+    "word": "collaborate",
+    "meaning": "v. 合作、協作",
+    "collocation": "collaborate with colleagues / collaborate on a project",
+    "example": "Our team collaborates on most projects through shared documents."
+   },
+   {
+    "word": "get used to",
+    "meaning": "phr. 習慣於（後接名詞或 V-ing）",
+    "collocation": "get used to working from home / get used to the new system",
+    "example": "It took me a month to get used to working from home."
+   },
+   {
+    "word": "juggle",
+    "meaning": "v. 同時兼顧（多件事）",
+    "collocation": "juggle work and family / juggle several tasks",
+    "example": "Many parents juggle work and childcare every day."
+   },
+   {
+    "word": "switch off",
+    "meaning": "phr. v. 放下工作、讓腦袋休息",
+    "collocation": "switch off after work / find it hard to switch off",
+    "example": "I go for a walk after work to help me switch off."
+   },
+   {
+    "word": "touch base (with)",
+    "meaning": "phr. 簡短聯繫、確認一下進度",
+    "collocation": "touch base with the team / touch base later",
+    "example": "Let's touch base on Friday to check our progress."
+   }
+  ]
+ }
+]

@@ -37,6 +37,28 @@ nav.tabs button{flex:1;border:0;background:none;padding:8px 0 7px;font-size:11px
 nav.tabs button .ic{font-size:20px;line-height:1.2}
 nav.tabs button.on{color:var(--pri);font-weight:700}
 @media(min-width:900px){nav.tabs{max-width:760px;margin:0 auto;border:1px solid var(--line);border-radius:18px 18px 0 0}}
+/* ---------- 電腦版（寬度 1024 以上）：左側選單、每日聽讀左右兩欄；手機不受影響 ---------- */
+@media(min-width:1024px){
+  :root{--side:212px}
+  nav.tabs{top:0;bottom:0;left:0;right:auto;width:var(--side);max-width:none;margin:0;flex-direction:column;gap:4px;padding:18px 12px;border:0;border-right:1px solid var(--line);border-radius:0}
+  nav.tabs::before{content:"英文教練";font-weight:800;font-size:19px;color:var(--pri);padding:2px 12px 16px}
+  nav.tabs button{flex:none;flex-direction:row;justify-content:flex-start;gap:10px;padding:10px 12px;font-size:15px;border-radius:12px}
+  nav.tabs button .ic{font-size:18px}
+  nav.tabs button:hover{background:#f8fafc}
+  nav.tabs button.on{background:var(--pri-soft)}
+  header.top{margin-left:var(--side);padding:12px 32px}
+  header.top h1{font-size:20px}
+  main{margin-left:var(--side);max-width:none;padding:20px 32px 40px}
+  main>section{max-width:1240px;margin:0 auto}
+  #tab-practice,#tab-notes,#tab-more{max-width:820px}
+  #tab-print{max-width:1000px}
+  #printPreview{max-height:70vh}
+  #lessonBody{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:20px;align-items:start}
+  #lessonBody .lcol{position:sticky;top:78px;max-height:calc(100vh - 94px);overflow:auto;border-radius:var(--radius)}
+  .passage{font-size:19px;line-height:1.9}
+  #vList{display:grid;grid-template-columns:1fr 1fr;column-gap:32px}
+  .toast{bottom:28px;left:calc(50% + var(--side) / 2)}
+}
 .card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:16px;margin-bottom:14px;box-shadow:0 1px 2px rgba(15,23,42,.04)}
 .card h2{font-size:18px;margin:0 0 6px}
 .card h3{font-size:15px;margin:0 0 8px}
@@ -465,7 +487,7 @@ function renderLesson(){
   const words = dayWords(d.day);
   const ans = state.userAnswers['day' + d.day] || {};
   const blanks = d.blankAnswers || [];
-  $('lessonBody').innerHTML = `
+  $('lessonBody').innerHTML = `<div class="lcol">
     <div class="card">
       <div class="row"><span class="chip pri">Day ${d.day}</span><span class="chip">${esc(d.date || '')}</span>
         ${d.status === '已完成' ? `<span class="chip ok">已完成${d.score != null ? '・' + d.score + ' 分' : ''}</span>` : '<span class="chip warn">待作答</span>'}</div>
@@ -482,6 +504,7 @@ function renderLesson(){
       ${d.hints ? `<div class="muted" style="margin-top:8px">💡 ${esc(d.hints)}</div>` : ''}
       <div class="muted" style="margin-top:4px">點黃色單字可看意思與發音</div>
     </div>` : ''}
+    </div><div class="rcol">
     <div class="card">
       <h3>今日 3 題小測驗</h3>
       ${d.readingQ ? `
@@ -512,7 +535,7 @@ function renderLesson(){
     <div class="card">
       <h3>本日單字（${words.length}）</h3>
       ${words.map(vRow).join('') || '<div class="muted">沒有單字</div>'}
-    </div>`;
+    </div></div>`;
 }
 function vRow(v){
   return `<div class="vitem">

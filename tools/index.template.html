@@ -1,0 +1,951 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#4f46e5">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="英文教練">
+<title>英文教練 English Coach</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<style>
+:root{
+  --bg:#f6f7fb;--card:#fff;--ink:#0f172a;--muted:#64748b;--line:#e2e8f0;
+  --pri:#4f46e5;--pri-soft:#eef2ff;--ok:#059669;--ok-soft:#ecfdf5;--bad:#e11d48;--bad-soft:#fff1f2;
+  --warn:#b45309;--warn-soft:#fffbeb;--radius:16px;
+  --safe-b:env(safe-area-inset-bottom,0px);
+}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;background:var(--bg);color:var(--ink);font-size:16px;line-height:1.6;-webkit-text-size-adjust:100%}
+button,input,select,textarea{font:inherit;color:inherit}
+button{cursor:pointer;-webkit-tap-highlight-color:transparent}
+a{color:var(--pri)}
+header.top{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);padding:10px 16px;display:flex;align-items:center;gap:10px}
+header.top h1{font-size:17px;margin:0;flex:1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.speed{display:flex;gap:4px}
+.speed button{border:1px solid var(--line);background:#fff;border-radius:999px;padding:3px 9px;font-size:12px;color:var(--muted)}
+.speed button.on{background:var(--pri);color:#fff;border-color:var(--pri)}
+main{max-width:760px;margin:0 auto;padding:14px 14px calc(90px + var(--safe-b))}
+nav.tabs{position:fixed;left:0;right:0;bottom:0;z-index:30;background:#fff;border-top:1px solid var(--line);display:flex;padding-bottom:var(--safe-b)}
+nav.tabs button{flex:1;border:0;background:none;padding:8px 0 7px;font-size:11px;color:var(--muted);display:flex;flex-direction:column;align-items:center;gap:1px}
+nav.tabs button .ic{font-size:20px;line-height:1.2}
+nav.tabs button.on{color:var(--pri);font-weight:700}
+@media(min-width:900px){nav.tabs{max-width:760px;margin:0 auto;border:1px solid var(--line);border-radius:18px 18px 0 0}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:16px;margin-bottom:14px;box-shadow:0 1px 2px rgba(15,23,42,.04)}
+.card h2{font-size:18px;margin:0 0 6px}
+.card h3{font-size:15px;margin:0 0 8px}
+.muted{color:var(--muted);font-size:13px}
+.row{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.grow{flex:1}
+.btn{border:0;border-radius:12px;padding:10px 14px;background:var(--pri);color:#fff;font-weight:600;font-size:14px}
+.btn.sec{background:var(--pri-soft);color:var(--pri)}
+.btn.ghost{background:#f1f5f9;color:#334155}
+.btn.ok{background:var(--ok)}
+.btn.bad{background:var(--bad)}
+.btn.sm{padding:6px 10px;font-size:13px;border-radius:10px}
+.btn.block{width:100%}
+.chip{display:inline-block;border-radius:999px;padding:2px 9px;font-size:12px;background:#f1f5f9;color:#475569}
+.chip.ok{background:var(--ok-soft);color:var(--ok)}
+.chip.warn{background:var(--warn-soft);color:var(--warn)}
+.chip.pri{background:var(--pri-soft);color:var(--pri)}
+input[type=text],input[type=number],input[type=search],input[type=date],select,textarea{width:100%;border:1px solid var(--line);border-radius:12px;padding:10px 12px;background:#f8fafc;font-size:16px}
+textarea{min-height:90px;resize:vertical}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--pri);outline-offset:0;background:#fff}
+label.f{display:block;font-size:13px;color:var(--muted);margin:10px 0 4px}
+.days{display:flex;gap:8px;overflow-x:auto;padding:2px 2px 8px;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch}
+.days button{flex:0 0 auto;scroll-snap-align:start;border:1px solid var(--line);background:#fff;border-radius:14px;padding:8px 12px;text-align:left;min-width:92px}
+.days button .d{font-weight:700;font-size:14px}
+.days button .t{font-size:11px;color:var(--muted);max-width:110px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.days button.on{border-color:var(--pri);background:var(--pri-soft)}
+.dot{display:inline-block;width:8px;height:8px;border-radius:50%;margin-left:4px;vertical-align:middle}
+.dot.ok{background:var(--ok)}.dot.warn{background:#f59e0b}
+.passage{font-size:17px;line-height:1.85;font-family:Georgia,"Times New Roman",serif}
+.passage mark{background:#fef3c7;border-radius:4px;padding:0 2px;cursor:pointer}
+.answer{display:none;margin-top:8px;background:var(--ok-soft);border-radius:12px;padding:10px 12px;font-size:14px;color:#065f46}
+.answer.show{display:block}
+.blank{width:150px!important;display:inline-block;margin:4px 6px 4px 0}
+.blank.good{border-color:var(--ok);background:var(--ok-soft)}
+.blank.badv{border-color:var(--bad);background:var(--bad-soft)}
+.vitem{display:flex;gap:10px;padding:12px 0;border-bottom:1px solid var(--line)}
+.vitem:last-child{border-bottom:0}
+.vitem .w{font-weight:700;font-size:17px}
+.vitem .m{font-size:14px;color:#334155}
+.vitem .e{font-size:13px;color:var(--muted);font-style:italic;margin-top:2px}
+.iconbtn{border:0;background:#f1f5f9;border-radius:10px;width:36px;height:36px;font-size:17px;flex:0 0 auto}
+.iconbtn.on{background:var(--ok-soft);color:var(--ok)}
+.flash{perspective:1000px;height:300px;margin:6px 0 14px}
+.flash .inner{position:relative;width:100%;height:100%;transition:transform .45s;transform-style:preserve-3d}
+.flash.flip .inner{transform:rotateY(180deg)}
+.flash .face{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden;border-radius:20px;border:1px solid var(--line);background:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:20px;text-align:center}
+.flash .back{transform:rotateY(180deg);background:#fbfbff}
+.flash .big{font-size:32px;font-weight:800}
+.opts{display:grid;gap:8px}
+.opts button{border:1px solid var(--line);background:#fff;border-radius:12px;padding:12px;text-align:left;font-size:15px}
+.opts button.good{border-color:var(--ok);background:var(--ok-soft)}
+.opts button.badv{border-color:var(--bad);background:var(--bad-soft)}
+.stats{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+@media(min-width:600px){.stats{grid-template-columns:repeat(4,1fr)}}
+.stat{background:#fff;border:1px solid var(--line);border-radius:14px;padding:12px}
+.stat .n{font-size:22px;font-weight:800}
+.stat .l{font-size:12px;color:var(--muted)}
+.bars .b{display:flex;align-items:center;gap:8px;font-size:13px;margin:6px 0}
+.bars .b .lab{width:52px;color:var(--muted)}
+.bars .b .track{flex:1;background:#f1f5f9;border-radius:999px;height:12px;overflow:hidden;display:flex}
+.bars .b .fill{background:var(--pri);height:100%}
+.bars .b .fill2{background:#c7d2fe;height:100%}
+.bars .b .val{width:44px;text-align:right}
+.mist{border-left:4px solid #f59e0b;padding:8px 12px;margin:10px 0;background:var(--warn-soft);border-radius:0 12px 12px 0}
+.mist.done{border-left-color:var(--ok);background:var(--ok-soft)}
+.mist .wr{color:var(--bad);text-decoration:line-through;font-size:14px}
+.mist .ri{color:var(--ok);font-weight:600;font-size:14px}
+.seg{display:flex;background:#f1f5f9;border-radius:12px;padding:3px;gap:3px}
+.seg button{flex:1;border:0;background:none;border-radius:10px;padding:8px 4px;font-size:13px;color:var(--muted);font-weight:600}
+.seg button.on{background:#fff;color:var(--pri);box-shadow:0 1px 2px rgba(0,0,0,.08)}
+.checks{display:flex;flex-wrap:wrap;gap:6px}
+.checks label{display:flex;align-items:center;gap:4px;border:1px solid var(--line);border-radius:999px;padding:4px 10px;font-size:13px;background:#fff}
+.toast{position:fixed;left:50%;bottom:calc(84px + var(--safe-b));transform:translateX(-50%);background:#0f172a;color:#fff;padding:9px 16px;border-radius:999px;font-size:14px;z-index:60;opacity:0;transition:opacity .2s;pointer-events:none;max-width:90%;text-align:center}
+.toast.show{opacity:1}
+.modal{position:fixed;inset:0;background:rgba(15,23,42,.45);z-index:50;display:none;align-items:flex-end;justify-content:center}
+.modal.show{display:flex}
+.modal .sheet{background:#fff;width:100%;max-width:760px;max-height:90vh;overflow:auto;border-radius:20px 20px 0 0;padding:18px 16px calc(18px + var(--safe-b))}
+@media(min-width:700px){.modal{align-items:center}.modal .sheet{border-radius:20px}}
+pre.code{background:#0f172a;color:#e2e8f0;border-radius:12px;padding:12px;font-size:12px;white-space:pre-wrap;word-break:break-word;max-height:260px;overflow:auto}
+.hidden{display:none!important}
+.yt{display:flex;align-items:center;gap:10px;background:#fef2f2;border-radius:12px;padding:10px 12px;text-decoration:none;color:#991b1b;font-size:14px;font-weight:600}
+/* ---------- print ---------- */
+#printArea{display:none}
+@media print{
+  @page{size:A4;margin:14mm 12mm}
+  body{background:#fff}
+  header.top,nav.tabs,main,.toast,.modal{display:none!important}
+  #printArea{display:block!important;color:#000;font-family:"Noto Sans TC","Microsoft JhengHei","PingFang TC",sans-serif}
+}
+#printArea h1{font-size:20px;margin:0 0 4px}
+#printArea .sub{font-size:11px;color:#555;margin-bottom:10px}
+#printArea table{width:100%;border-collapse:collapse;font-size:var(--pfs,12.5px)}
+#printArea th,#printArea td{border:1px solid #999;padding:5px 6px;vertical-align:top;text-align:left}
+#printArea th{background:#eee}
+#printArea tr{page-break-inside:avoid;break-inside:avoid}
+#printArea .pw{font-weight:700;font-size:1.12em}
+#printArea .pe{font-family:Georgia,serif;font-style:italic}
+#printArea .blankcell{color:transparent}
+#printArea .lesson{page-break-before:always;break-before:page}
+#printArea .lesson:first-of-type{page-break-before:auto;break-before:auto}
+#printArea .ppass{font-family:Georgia,serif;font-size:calc(var(--pfs,12.5px) * 1.15);line-height:1.9;border:1px solid #bbb;padding:10px 12px;border-radius:6px;margin:8px 0 12px}
+#printArea .wline{border-bottom:1px solid #999;height:22px}
+#printArea h2{font-size:16px;margin:4px 0}
+#printArea .key{page-break-before:always;break-before:page}
+#printPreview{border:1px dashed var(--line);border-radius:12px;padding:12px;background:#fff;max-height:340px;overflow:auto;margin-top:10px}
+#printPreview table{width:100%;border-collapse:collapse;font-size:12px}
+#printPreview th,#printPreview td{border:1px solid #cbd5e1;padding:4px 6px;text-align:left;vertical-align:top}
+</style>
+</head>
+<body>
+<header class="top">
+  <h1 id="hdrTitle">英文教練</h1>
+  <div class="speed" id="speedBox">
+    <button data-r="0.8">0.8x</button><button data-r="1" class="on">1x</button><button data-r="1.15">1.15x</button>
+  </div>
+</header>
+
+<main>
+  <!-- ===== 今日 ===== -->
+  <section id="tab-lesson">
+    <div class="days" id="dayBar"></div>
+    <div id="lessonBody"></div>
+  </section>
+
+  <!-- ===== 單字 ===== -->
+  <section id="tab-vocab" class="hidden">
+    <div class="card">
+      <div class="row">
+        <input type="search" id="vSearch" class="grow" placeholder="搜尋單字、中文、例句…" style="flex:1;min-width:160px">
+      </div>
+      <div class="row" style="margin-top:8px">
+        <select id="vDay" style="flex:1"></select>
+        <select id="vStatus" style="flex:1">
+          <option value="all">全部狀態</option><option value="learning">學習中</option><option value="mastered">已掌握</option>
+        </select>
+      </div>
+      <div class="row" style="margin-top:8px">
+        <span class="muted grow" id="vCount"></span>
+        <button class="btn sm sec" id="vAddBtn">＋ 新增單字</button>
+      </div>
+    </div>
+    <div class="card" id="vList"></div>
+  </section>
+
+  <!-- ===== 練習 ===== -->
+  <section id="tab-practice" class="hidden">
+    <div class="card">
+      <div class="seg" id="pMode">
+        <button data-m="flash" class="on">閃卡</button><button data-m="listen">聽音選義</button><button data-m="spell">聽寫拼字</button>
+      </div>
+      <label class="f">練習範圍</label>
+      <select id="pScope"></select>
+    </div>
+    <div class="card" id="pArea"></div>
+  </section>
+
+  <!-- ===== 筆記 ===== -->
+  <section id="tab-notes" class="hidden">
+    <div class="card">
+      <h2>盲區與校正筆記</h2>
+      <p class="muted" style="margin:0">把 Gemini 批改指出的錯誤記下來，之後複習。</p>
+      <div class="row" style="margin-top:10px">
+        <div class="seg grow" id="mFilter"><button data-f="open" class="on">待複習</button><button data-f="done">已克服</button><button data-f="all">全部</button></div>
+        <button class="btn sm" id="mAddBtn">＋ 新增</button>
+      </div>
+    </div>
+    <div id="mList"></div>
+  </section>
+
+  <!-- ===== 列印 ===== -->
+  <section id="tab-print" class="hidden">
+    <div class="card">
+      <h2>列印單字講義</h2>
+      <p class="muted" style="margin:0 0 6px">選好範圍與版型後按「列印」，手機可在列印畫面選「另存 PDF」。</p>
+      <label class="f">版型</label>
+      <div class="seg" id="prLayout">
+        <button data-l="list" class="on">單字表</button><button data-l="test">自我測驗</button><button data-l="reading">閱讀講義</button>
+      </div>
+      <p class="muted" id="prLayoutHint" style="margin:6px 0 0"></p>
+      <label class="f">選擇天數</label>
+      <div class="row" style="margin-bottom:6px"><button class="btn sm ghost" id="prAll">全選</button><button class="btn sm ghost" id="prNone">全不選</button><button class="btn sm ghost" id="prLatest">只選最新一天</button></div>
+      <div class="checks" id="prDays"></div>
+      <label class="f">單字狀態</label>
+      <select id="prStatus"><option value="all">全部單字</option><option value="learning">只印學習中</option><option value="mastered">只印已掌握</option></select>
+      <div id="prTestOpts">
+        <label class="f">自我測驗要遮住</label>
+        <select id="prHide"><option value="meaning">遮住中文（看英文想意思）</option><option value="word">遮住英文（看中文寫英文）</option></select>
+        <label class="row" style="margin-top:8px;font-size:14px"><input type="checkbox" id="prKey" checked> 最後附上解答頁</label>
+      </div>
+      <label class="f">字體大小</label>
+      <select id="prFont"><option value="11">小（一頁放較多）</option><option value="12.5" selected>中</option><option value="14.5">大（好閱讀）</option></select>
+      <label class="row" style="margin-top:8px;font-size:14px"><input type="checkbox" id="prShuffle"> 打亂順序</label>
+      <div class="row" style="margin-top:14px">
+        <span class="muted grow" id="prCount"></span>
+        <button class="btn" id="prGo">🖨️ 列印</button>
+      </div>
+      <div id="printPreview"></div>
+    </div>
+  </section>
+
+  <!-- ===== 更多 ===== -->
+  <section id="tab-more" class="hidden">
+    <div class="card">
+      <h2>加入新的一天（Gemini 匯入）</h2>
+      <p class="muted" style="margin:0 0 8px">步驟：① 複製下方指令貼到 Gemini → ② 複製 Gemini 回覆的 JSON → ③ 貼到這裡按「匯入」。</p>
+      <div class="row"><button class="btn sec" id="copyPromptBtn">① 複製 Gemini 指令</button><button class="btn ghost sm" id="showPromptBtn">看指令內容</button></div>
+      <pre class="code hidden" id="promptBox"></pre>
+      <label class="f">③ 貼上 Gemini 的回覆（可以整段貼，會自動抓出 JSON）</label>
+      <textarea id="importText" placeholder='{"day": 10, "topic": "...", ...}' style="min-height:140px;font-family:ui-monospace,monospace;font-size:13px"></textarea>
+      <div class="row" style="margin-top:8px"><button class="btn sm ghost" id="pasteBtn">📋 從剪貼簿貼上</button><span class="grow"></span><button class="btn" id="importBtn">匯入</button></div>
+      <div id="importMsg" class="muted" style="margin-top:6px"></div>
+    </div>
+    <div class="card">
+      <h2>進度</h2>
+      <div class="stats" id="kpis"></div>
+      <h3 style="margin-top:16px">每天測驗分數</h3>
+      <div class="bars" id="scoreBars"></div>
+      <h3 style="margin-top:16px">每天單字掌握（深色＝已掌握）</h3>
+      <div class="bars" id="masteryBars"></div>
+    </div>
+    <div class="card">
+      <h2>備份與同步</h2>
+      <p class="muted" style="margin:0 0 8px">學習紀錄存在這台裝置的瀏覽器裡。要換手機或電腦時，先匯出備份檔，再到另一台匯入。舊版 English Coach Studio 匯出的 JSON 也能直接匯入。</p>
+      <div class="row">
+        <button class="btn sec" id="expJson">匯出備份 JSON</button>
+        <button class="btn sec" id="expCsv">匯出單字 CSV</button>
+        <label class="btn ghost" style="display:inline-block">匯入備份 JSON<input type="file" id="impFile" accept=".json,application/json" class="hidden"></label>
+      </div>
+    </div>
+    <div class="card">
+      <h2>管理</h2>
+      <div class="row">
+        <button class="btn ghost sm" id="editDayBtn">編輯目前這一天</button>
+        <button class="btn ghost sm" id="delDayBtn">刪除目前這一天</button>
+        <button class="btn bad sm" id="resetBtn">重設所有資料</button>
+      </div>
+      <p class="muted" id="verInfo" style="margin-top:10px"></p>
+    </div>
+  </section>
+</main>
+
+<nav class="tabs" id="tabs">
+  <button data-t="lesson" class="on"><span class="ic">📖</span>每日聽讀</button>
+  <button data-t="vocab"><span class="ic">🔤</span>單字庫</button>
+  <button data-t="practice"><span class="ic">🎧</span>練習</button>
+  <button data-t="notes"><span class="ic">📝</span>筆記</button>
+  <button data-t="print"><span class="ic">🖨️</span>列印</button>
+  <button data-t="more"><span class="ic">⚙️</span>更多</button>
+</nav>
+
+<div class="modal" id="modal"><div class="sheet" id="modalBody"></div></div>
+<div class="toast" id="toast"></div>
+<div id="printArea"></div>
+
+<script>
+const SEED = /*SEED*/null;
+const STORAGE_KEY = 'english_coach_app_v2';
+const APP_VERSION = '2.0.0';
+
+/* ---------------- state ---------------- */
+let state = load();
+let ui = { tab: 'lesson', day: null, rate: 1, vq: '', vday: 'all', vstatus: 'all', pmode: 'flash', pscope: 'learning', mfilter: 'open', prLayout: 'list' };
+let practice = { deck: [], i: 0, cur: null, answered: false, stats: { n: 0, ok: 0, streak: 0 } };
+
+function clone(o){ return JSON.parse(JSON.stringify(o)); }
+function seedState(){
+  const s = clone(SEED || { vocab: [], days: [], mistakes: [] });
+  return normalize({ vocab: s.vocab, days: s.days, mistakes: s.mistakes || [], userAnswers: {}, parroto: s.parroto || null });
+}
+function normalize(s){
+  s.days = (s.days || []).map(d => ({ ...d, day: Number(d.day), blankAnswers: toArr(d.blankAnswers) }));
+  s.days.sort((a, b) => a.day - b.day);
+  let maxId = 0;
+  s.vocab = (s.vocab || []).map(v => {
+    const o = { ...v };
+    if (o.day == null) { const m = /Day\s*(\d+)/i.exec(o.source || ''); o.day = m ? Number(m[1]) : null; }
+    else o.day = Number(o.day);
+    if (!o.status) o.status = '學習中';
+    if (typeof o.id === 'number') maxId = Math.max(maxId, o.id);
+    return o;
+  });
+  s.vocab.forEach(v => { if (typeof v.id !== 'number') v.id = ++maxId; });
+  s.mistakes = s.mistakes || [];
+  s.userAnswers = s.userAnswers || {};
+  return s;
+}
+function toArr(x){
+  if (Array.isArray(x)) return x.map(String);
+  if (typeof x === 'string' && x.trim()) {
+    try { const j = JSON.parse(x.replace(/'/g, '"')); if (Array.isArray(j)) return j.map(String); } catch (e) {}
+    return x.split(/[\/|,]/).map(t => t.trim()).filter(Boolean);
+  }
+  return [];
+}
+function load(){
+  try {
+    const raw = localStorage.getItem(STORAGE_KEY);
+    if (raw) { const p = JSON.parse(raw); if (p && Array.isArray(p.days) && Array.isArray(p.vocab)) return normalize(p); }
+  } catch (e) {}
+  return seedState();
+}
+function save(){ try { localStorage.setItem(STORAGE_KEY, JSON.stringify(state)); } catch (e) { toast('儲存失敗：裝置空間不足？'); } }
+
+/* ---------------- helpers ---------------- */
+const $ = id => document.getElementById(id);
+function esc(s){ return String(s == null ? '' : s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c])); }
+let toastT;
+function toast(msg){ const t = $('toast'); t.textContent = msg; t.classList.add('show'); clearTimeout(toastT); toastT = setTimeout(() => t.classList.remove('show'), 2200); }
+function shuffle(a){ a = [...a]; for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; }
+function dayObj(n){ return state.days.find(d => d.day === n); }
+function dayWords(n){ return state.vocab.filter(v => v.day === n); }
+function isMastered(v){ return v.status === '已掌握'; }
+function dayLabel(d){ return `Day ${d.day}${d.shortTitle ? ' ' + d.shortTitle : ''}`; }
+function today(){ const d = new Date(); return new Date(d.getTime() - d.getTimezoneOffset() * 60000).toISOString().slice(0, 10); }
+
+let voice = null;
+function pickVoice(){
+  if (!('speechSynthesis' in window)) return;
+  const vs = speechSynthesis.getVoices();
+  voice = vs.find(v => /en[-_]US/i.test(v.lang) && /Samantha|Google|Natural|Aria|Jenny/i.test(v.name)) || vs.find(v => /en[-_]US/i.test(v.lang)) || vs.find(v => /^en/i.test(v.lang)) || null;
+}
+if ('speechSynthesis' in window) { pickVoice(); speechSynthesis.onvoiceschanged = pickVoice; }
+function speak(text, rate){
+  if (!('speechSynthesis' in window)) { toast('這個瀏覽器不支援朗讀'); return; }
+  speechSynthesis.cancel();
+  const u = new SpeechSynthesisUtterance(text);
+  u.lang = 'en-US'; if (voice) u.voice = voice;
+  u.rate = rate || ui.rate;
+  speechSynthesis.speak(u);
+}
+function stopSpeak(){ if ('speechSynthesis' in window) speechSynthesis.cancel(); }
+
+/* ---------------- tabs ---------------- */
+function switchTab(t){
+  ui.tab = t; stopSpeak();
+  document.querySelectorAll('nav.tabs button').forEach(b => b.classList.toggle('on', b.dataset.t === t));
+  ['lesson', 'vocab', 'practice', 'notes', 'print', 'more'].forEach(x => $('tab-' + x).classList.toggle('hidden', x !== t));
+  const titles = { lesson: '每日聽讀', vocab: '單字庫', practice: '練習', notes: '盲區筆記', print: '列印講義', more: '匯入・進度・備份' };
+  $('hdrTitle').textContent = titles[t];
+  render(); window.scrollTo(0, 0);
+}
+function render(){
+  if (ui.tab === 'lesson') renderLesson();
+  else if (ui.tab === 'vocab') renderVocab();
+  else if (ui.tab === 'practice') renderPractice(true);
+  else if (ui.tab === 'notes') renderNotes();
+  else if (ui.tab === 'print') renderPrintUI();
+  else if (ui.tab === 'more') renderMore();
+}
+
+/* ---------------- lesson ---------------- */
+function defaultDay(){
+  const pending = state.days.find(d => d.status !== '已完成');
+  return pending ? pending.day : (state.days.length ? state.days[state.days.length - 1].day : null);
+}
+function renderDayBar(){
+  $('dayBar').innerHTML = state.days.map(d => `
+    <button data-day="${d.day}" class="${d.day === ui.day ? 'on' : ''}">
+      <div class="d">Day ${d.day}<span class="dot ${d.status === '已完成' ? 'ok' : 'warn'}"></span></div>
+      <div class="t">${esc(d.shortTitle || d.topic || '')}</div>
+    </button>`).join('');
+  const on = $('dayBar').querySelector('.on'); if (on) on.scrollIntoView({ block: 'nearest', inline: 'center' });
+}
+function highlight(passage, words){
+  let html = esc(passage);
+  const list = words.map(w => w.word).filter(Boolean).sort((a, b) => b.length - a.length);
+  list.forEach(w => {
+    const re = new RegExp('(^|[^A-Za-z>])(' + w.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + ')(?![A-Za-z])', 'gi');
+    html = html.replace(re, (m, pre, hit) => `${pre}<mark data-w="${esc(w)}">${hit}</mark>`);
+  });
+  return html.replace(/\n/g, '<br>');
+}
+function renderLesson(){
+  if (ui.day == null || !dayObj(ui.day)) ui.day = defaultDay();
+  renderDayBar();
+  const d = dayObj(ui.day);
+  if (!d) { $('lessonBody').innerHTML = `<div class="card"><h2>還沒有課程</h2><p class="muted">到「更多」分頁用 Gemini 匯入第一天的內容。</p></div>`; return; }
+  const words = dayWords(d.day);
+  const ans = state.userAnswers['day' + d.day] || {};
+  const blanks = d.blankAnswers || [];
+  $('lessonBody').innerHTML = `
+    <div class="card">
+      <div class="row"><span class="chip pri">Day ${d.day}</span><span class="chip">${esc(d.date || '')}</span>
+        ${d.status === '已完成' ? `<span class="chip ok">已完成${d.score != null ? '・' + d.score + ' 分' : ''}</span>` : '<span class="chip warn">待作答</span>'}</div>
+      <h2 style="margin-top:8px">${esc(d.shortTitle || d.topic || '')}</h2>
+      ${d.topic && d.topic !== d.shortTitle ? `<div class="muted">${esc(d.topic)}</div>` : ''}
+      ${d.focus ? `<div class="muted" style="margin-top:4px">🎯 ${esc(d.focus)}</div>` : ''}
+      ${d.videoUrl ? `<a class="yt" style="margin-top:10px" href="${esc(d.videoUrl)}" target="_blank" rel="noopener">▶ ${esc(d.videoTitle || '觀看影片')}</a>` : ''}
+    </div>
+    ${d.passage ? `
+    <div class="card">
+      <div class="row"><h3 class="grow" style="margin:0">短文閱讀</h3>
+        <button class="btn sm" id="readBtn">🔊 朗讀</button><button class="btn sm ghost" id="stopBtn">■</button></div>
+      <div class="passage" id="passage" style="margin-top:8px">${highlight(d.passage, words)}</div>
+      ${d.hints ? `<div class="muted" style="margin-top:8px">💡 ${esc(d.hints)}</div>` : ''}
+      <div class="muted" style="margin-top:4px">點黃色單字可看意思與發音</div>
+    </div>` : ''}
+    <div class="card">
+      <h3>今日 3 題小測驗</h3>
+      ${d.readingQ ? `
+      <div style="margin-top:6px"><b>1. 閱讀理解</b><div>${esc(d.readingQ)}</div>
+        <textarea data-q="q1" placeholder="用中文或英文作答…">${esc(ans.q1 || '')}</textarea>
+        <button class="btn sm sec" data-reveal="a1" style="margin-top:6px">看參考答案</button>
+        <div class="answer" id="a1">參考重點：${esc(d.readingAns || '')}</div></div>` : ''}
+      ${d.blankPrompt ? `
+      <div style="margin-top:16px"><b>2. 填空</b><div>${esc(d.blankPrompt)}</div>
+        <div>${blanks.map((_, i) => `<input type="text" class="blank" data-bi="${i}" autocapitalize="off" autocomplete="off" spellcheck="false" placeholder="第 ${i + 1} 格" value="${esc((ans.q2 || [])[i] || '')}">`).join('')}</div>
+        <button class="btn sm" id="checkBlank" style="margin-top:6px">對答案</button>
+        <div id="blankFb" class="muted" style="margin-top:4px"></div></div>` : ''}
+      ${d.outputPrompt ? `
+      <div style="margin-top:16px"><b>3. 翻譯／造句</b><div>${esc(d.outputPrompt)}</div>
+        <textarea data-q="q3" placeholder="寫下你的英文句子…" autocapitalize="sentences">${esc(ans.q3 || '')}</textarea>
+        <div class="row" style="margin-top:6px"><button class="btn sm sec" data-reveal="a3">看示範句</button>
+          <button class="btn sm ghost" id="copyForGemini">複製作答給 Gemini 批改</button></div>
+        <div class="answer" id="a3">道地示範：${esc(d.outputSample || '')} <button class="iconbtn" data-say="${esc(d.outputSample || '')}" style="width:30px;height:30px;font-size:14px">🔊</button></div></div>` : ''}
+    </div>
+    <div class="card">
+      <h3>完成今天</h3>
+      <div class="row"><input type="number" id="scoreIn" min="0" max="100" placeholder="Gemini 給的分數（0-100）" value="${d.score != null ? esc(d.score) : ''}" style="flex:1">
+        <button class="btn ok" id="doneBtn">${d.status === '已完成' ? '更新分數' : '標記完成'}</button></div>
+      ${d.notes && !/^待完成/.test(d.notes) ? `<div class="muted" style="margin-top:8px">📝 ${esc(d.notes)}</div>` : ''}
+      <label class="f">批改筆記（可貼 Gemini 的回饋）</label>
+      <textarea id="notesIn" placeholder="例如：career ≠ carrier…">${esc(d.notes && !/^待完成/.test(d.notes) ? d.notes : '')}</textarea>
+    </div>
+    <div class="card">
+      <h3>本日單字（${words.length}）</h3>
+      ${words.map(vRow).join('') || '<div class="muted">沒有單字</div>'}
+    </div>`;
+}
+function vRow(v){
+  return `<div class="vitem">
+    <div class="grow" data-open="${v.id}" style="cursor:pointer">
+      <div class="w">${esc(v.word)}</div>
+      <div class="m">${esc(v.meaning)}</div>
+      ${v.collocation ? `<div class="muted">🔗 ${esc(v.collocation)}</div>` : ''}
+      ${v.example ? `<div class="e">${esc(v.example)}</div>` : ''}
+    </div>
+    <div style="display:flex;flex-direction:column;gap:6px">
+      <button class="iconbtn" data-say="${esc(v.word)}" aria-label="發音">🔊</button>
+      <button class="iconbtn ${isMastered(v) ? 'on' : ''}" data-master="${v.id}" aria-label="已掌握">${isMastered(v) ? '✓' : '○'}</button>
+    </div></div>`;
+}
+
+/* ---------------- vocab ---------------- */
+function dayOptions(withAll, allLabel){
+  return (withAll ? `<option value="all">${allLabel || '全部天數'}</option>` : '') +
+    state.days.map(d => `<option value="${d.day}">${esc(dayLabel(d))}</option>`).join('') +
+    (state.vocab.some(v => v.day == null) ? '<option value="custom">自訂單字</option>' : '');
+}
+function filterVocab(dayF, statusF, q){
+  return state.vocab.filter(v => {
+    if (dayF === 'custom' && v.day != null) return false;
+    if (dayF !== 'all' && dayF !== 'custom' && v.day !== Number(dayF)) return false;
+    if (statusF === 'learning' && isMastered(v)) return false;
+    if (statusF === 'mastered' && !isMastered(v)) return false;
+    if (q) { const h = `${v.word} ${v.meaning} ${v.collocation} ${v.example}`.toLowerCase(); if (!h.includes(q.toLowerCase())) return false; }
+    return true;
+  });
+}
+function renderVocab(){
+  $('vDay').innerHTML = dayOptions(true); $('vDay').value = ui.vday;
+  if ($('vDay').value !== ui.vday) { ui.vday = 'all'; $('vDay').value = 'all'; }
+  $('vStatus').value = ui.vstatus; $('vSearch').value = ui.vq;
+  const list = filterVocab(ui.vday, ui.vstatus, ui.vq.trim());
+  $('vCount').textContent = `共 ${list.length} 個（全部 ${state.vocab.length}，已掌握 ${state.vocab.filter(isMastered).length}）`;
+  $('vList').innerHTML = list.slice().reverse().map(vRow).join('') || '<div class="muted">找不到符合的單字</div>';
+}
+function wordModal(id){
+  const v = state.vocab.find(x => x.id === id); if (!v) return;
+  openModal(`
+    <div class="row"><span class="chip">${esc(v.source || (v.day ? 'Day ' + v.day : '自訂'))}</span><span class="grow"></span><button class="btn sm ghost" data-close>關閉</button></div>
+    <div class="row" style="margin-top:8px"><h2 class="grow" style="margin:0;font-size:26px">${esc(v.word)}</h2><button class="iconbtn" data-say="${esc(v.word)}">🔊</button></div>
+    <div style="font-size:17px;margin-top:4px">${esc(v.meaning)}</div>
+    ${v.collocation ? `<div class="muted" style="margin-top:8px">🔗 搭配詞：${esc(v.collocation)}</div>` : ''}
+    ${v.example ? `<div class="row" style="margin-top:10px"><div class="e grow" style="font-style:italic">${esc(v.example)}</div><button class="iconbtn" data-say="${esc(v.example)}">🔊</button></div>` : ''}
+    <div class="row" style="margin-top:16px">
+      <button class="btn ${isMastered(v) ? 'ghost' : 'ok'} grow" data-master="${v.id}" data-close>${isMastered(v) ? '改回學習中' : '✓ 標記已掌握'}</button>
+      <button class="btn sec" data-editword="${v.id}">編輯</button>
+    </div>`);
+}
+function wordForm(v){
+  const isNew = !v; v = v || { word: '', meaning: '', collocation: '', example: '', day: ui.day };
+  openModal(`
+    <h2>${isNew ? '新增單字' : '編輯單字'}</h2>
+    <label class="f">英文單字／片語</label><input type="text" id="fw" value="${esc(v.word)}" autocapitalize="off">
+    <label class="f">中文意思（可含詞性，如 n. 衝動消費）</label><input type="text" id="fm" value="${esc(v.meaning)}">
+    <label class="f">搭配詞</label><input type="text" id="fc" value="${esc(v.collocation)}" autocapitalize="off">
+    <label class="f">例句</label><textarea id="fe">${esc(v.example)}</textarea>
+    <label class="f">歸屬</label><select id="fd"><option value="">自訂（不屬於某一天）</option>${state.days.map(d => `<option value="${d.day}" ${v.day === d.day ? 'selected' : ''}>${esc(dayLabel(d))}</option>`).join('')}</select>
+    <div class="row" style="margin-top:16px">
+      ${isNew ? '' : `<button class="btn bad sm" id="fdel">刪除</button>`}<span class="grow"></span>
+      <button class="btn ghost" data-close>取消</button><button class="btn" id="fsave">儲存</button></div>`);
+  $('fsave').onclick = () => {
+    const word = $('fw').value.trim(), meaning = $('fm').value.trim();
+    if (!word || !meaning) { toast('請填寫單字與中文意思'); return; }
+    const day = $('fd').value ? Number($('fd').value) : null;
+    const d = day != null ? dayObj(day) : null;
+    const data = { word, meaning, collocation: $('fc').value.trim(), example: $('fe').value.trim(), day,
+      source: d ? `Day ${d.day} ${d.shortTitle || ''}`.trim() : '自訂補充' };
+    if (isNew) state.vocab.push({ id: nextVocabId(), date: today(), status: '學習中', ...data });
+    else Object.assign(state.vocab.find(x => x.id === v.id), data);
+    save(); closeModal(); render(); toast('已儲存');
+  };
+  if (!isNew) $('fdel').onclick = () => { if (!confirmInline('fdel')) return; state.vocab = state.vocab.filter(x => x.id !== v.id); save(); closeModal(); render(); toast('已刪除'); };
+}
+function confirmInline(id){
+  const b = $(id); if (b.dataset.armed) return true;
+  b.dataset.armed = '1'; const t = b.textContent; b.textContent = '再按一次確認'; setTimeout(() => { if (b) { delete b.dataset.armed; b.textContent = t; } }, 3000); return false;
+}
+function nextVocabId(){ return state.vocab.reduce((m, v) => Math.max(m, v.id || 0), 0) + 1; }
+
+/* ---------------- practice ---------------- */
+function practicePool(){
+  const s = ui.pscope; let p = state.vocab;
+  if (s === 'learning') p = p.filter(v => !isMastered(v));
+  else if (s === 'latest') { const last = state.days[state.days.length - 1]; p = last ? dayWords(last.day) : p; }
+  else if (s !== 'all') p = p.filter(v => v.day === Number(s));
+  return p.length ? p : state.vocab;
+}
+function renderPractice(reset){
+  $('pScope').innerHTML = `<option value="learning">學習中的單字</option><option value="latest">最新一天</option><option value="all">全部單字</option>` + state.days.map(d => `<option value="${d.day}">${esc(dayLabel(d))}</option>`).join('');
+  $('pScope').value = ui.pscope;
+  document.querySelectorAll('#pMode button').forEach(b => b.classList.toggle('on', b.dataset.m === ui.pmode));
+  if (reset || !practice.deck.length) { practice.deck = shuffle(practicePool()); practice.i = 0; practice.stats = { n: 0, ok: 0, streak: 0 }; }
+  if (!practice.deck.length) { $('pArea').innerHTML = '<div class="muted">沒有單字可練習</div>'; return; }
+  if (ui.pmode === 'flash') renderFlash(); else nextQuiz();
+}
+function renderFlash(){
+  const v = practice.deck[practice.i % practice.deck.length];
+  const live = state.vocab.find(x => x.id === v.id) || v;
+  $('pArea').innerHTML = `
+    <div class="row"><span class="muted grow">第 ${practice.i % practice.deck.length + 1} / ${practice.deck.length} 張・點卡片翻面</span><span class="chip">${esc(live.source || '')}</span></div>
+    <div class="flash" id="fc"><div class="inner">
+      <div class="face"><div class="big">${esc(live.word)}</div><div class="muted" style="margin-top:10px">想一想意思，再點一下</div></div>
+      <div class="face back"><div style="font-size:22px;font-weight:800">${esc(live.word)}</div><div style="font-size:18px;margin-top:6px">${esc(live.meaning)}</div>
+        ${live.collocation ? `<div class="muted" style="margin-top:8px">🔗 ${esc(live.collocation)}</div>` : ''}
+        ${live.example ? `<div class="e" style="margin-top:8px;font-style:italic;font-size:14px">${esc(live.example)}</div>` : ''}</div>
+    </div></div>
+    <div class="row">
+      <button class="btn ghost" id="fcPrev">←</button>
+      <button class="btn sec" data-say="${esc(live.word)}">🔊</button>
+      <button class="btn ${isMastered(live) ? 'ghost' : 'ok'} grow" id="fcMaster">${isMastered(live) ? '已掌握 ✓' : '我會了'}</button>
+      <button class="btn" id="fcNext">下一張 →</button>
+    </div>`;
+  $('fc').onclick = () => $('fc').classList.toggle('flip');
+  $('fcPrev').onclick = () => { practice.i = (practice.i - 1 + practice.deck.length) % practice.deck.length; renderFlash(); };
+  $('fcNext').onclick = () => { practice.i++; renderFlash(); };
+  $('fcMaster').onclick = () => { toggleMaster(live.id); practice.i++; renderFlash(); };
+}
+function nextQuiz(){
+  const pool = practice.deck;
+  const target = pool[practice.i % pool.length]; practice.i++;
+  practice.cur = target; practice.answered = false;
+  const st = practice.stats;
+  const head = `<div class="row"><span class="muted grow">已答 ${st.n} 題・答對 ${st.ok}・連對 ${st.streak} 🔥</span></div>`;
+  if (ui.pmode === 'listen') {
+    const others = shuffle(state.vocab.filter(v => v.id !== target.id && v.meaning !== target.meaning)).slice(0, 3);
+    const opts = shuffle([target, ...others]);
+    $('pArea').innerHTML = `${head}
+      <div style="text-align:center;margin:18px 0"><button class="btn" style="font-size:20px;padding:16px 26px" data-say="${esc(target.word)}">🔊 再聽一次</button></div>
+      <div class="opts">${opts.map(o => `<button data-opt="${o.id}">${esc(o.meaning)}</button>`).join('')}</div>
+      <div id="qfb" style="margin-top:10px"></div>`;
+    setTimeout(() => speak(target.word), 250);
+  } else {
+    $('pArea').innerHTML = `${head}
+      <div style="text-align:center;margin:14px 0"><button class="btn" style="font-size:20px;padding:16px 26px" data-say="${esc(target.word)}">🔊 再聽一次</button></div>
+      <div class="muted" style="text-align:center;margin-bottom:8px">提示：${esc(target.meaning)}</div>
+      <div class="row"><input type="text" id="spIn" autocapitalize="off" autocomplete="off" spellcheck="false" placeholder="聽到的英文拼字…" style="flex:1"><button class="btn" id="spGo">送出</button></div>
+      <div id="qfb" style="margin-top:10px"></div>`;
+    setTimeout(() => speak(target.word), 250);
+    $('spIn').onkeydown = e => { if (e.key === 'Enter') $('spGo').click(); };
+    $('spGo').onclick = () => {
+      if (practice.answered) { nextQuiz(); return; }
+      const ok = norm($('spIn').value) === norm(target.word);
+      gradeQuiz(ok); $('spIn').classList.add(ok ? 'good' : 'badv'); $('spGo').textContent = '下一題 →';
+    };
+  }
+}
+function norm(s){ return String(s || '').toLowerCase().replace(/[’']/g, "'").replace(/[^a-z' -]/g, '').replace(/\s+/g, ' ').trim(); }
+function gradeQuiz(ok){
+  practice.answered = true; const t = practice.cur, st = practice.stats;
+  st.n++; if (ok) { st.ok++; st.streak++; } else st.streak = 0;
+  $('qfb').innerHTML = `<div class="answer show" style="${ok ? '' : 'background:var(--bad-soft);color:#9f1239'}">${ok ? '✅ 答對了！' : '❌ 正確答案：'} <b>${esc(t.word)}</b> ${esc(t.meaning)}${t.example ? `<div style="font-style:italic;margin-top:4px">${esc(t.example)}</div>` : ''}</div>
+    ${ui.pmode === 'listen' ? '<button class="btn block" id="qNext" style="margin-top:8px">下一題 →</button>' : ''}`;
+  if ($('qNext')) $('qNext').onclick = nextQuiz;
+}
+
+/* ---------------- notes ---------------- */
+function renderNotes(){
+  document.querySelectorAll('#mFilter button').forEach(b => b.classList.toggle('on', b.dataset.f === ui.mfilter));
+  let list = state.mistakes.slice().reverse();
+  if (ui.mfilter === 'open') list = list.filter(m => !m.resolved);
+  if (ui.mfilter === 'done') list = list.filter(m => m.resolved);
+  $('mList').innerHTML = list.map(m => `
+    <div class="card" style="padding:12px 14px">
+      <div class="row"><span class="chip">${esc(m.day || '')}</span><span class="chip warn">${esc(m.category || '')}</span><span class="grow"></span>
+        <button class="btn sm ${m.resolved ? 'ghost' : 'ok'}" data-mres="${esc(m.id)}">${m.resolved ? '改回待複習' : '✓ 已克服'}</button>
+        <button class="iconbtn" data-mdel="${esc(m.id)}" style="width:32px;height:32px">🗑</button></div>
+      <div class="mist ${m.resolved ? 'done' : ''}">
+        <div class="wr">${esc(m.wrong)}</div><div class="ri">${esc(m.right)}</div>
+        ${m.note ? `<div class="muted" style="margin-top:4px">${esc(m.note)}</div>` : ''}</div>
+    </div>`).join('') || '<div class="card muted">這裡目前沒有筆記</div>';
+}
+function mistakeForm(){
+  openModal(`<h2>新增校正筆記</h2>
+    <label class="f">來源</label><select id="mDay">${state.days.slice().reverse().map(d => `<option>Day ${d.day}</option>`).join('')}<option>其他</option></select>
+    <label class="f">類別</label><select id="mCat"><option>拼字混淆</option><option>詞性與文法</option><option>搭配詞</option><option>時態語態</option><option>聽力</option><option>其他</option></select>
+    <label class="f">我寫錯的句子</label><input type="text" id="mWrong" autocapitalize="off">
+    <label class="f">正確寫法</label><input type="text" id="mRight" autocapitalize="off">
+    <label class="f">說明</label><textarea id="mNote"></textarea>
+    <div class="row" style="margin-top:16px"><span class="grow"></span><button class="btn ghost" data-close>取消</button><button class="btn" id="mSave">儲存</button></div>`);
+  $('mSave').onclick = () => {
+    if (!$('mWrong').value.trim() && !$('mRight').value.trim()) { toast('請至少填寫一欄'); return; }
+    state.mistakes.push({ id: 'm' + Date.now(), day: $('mDay').value, category: $('mCat').value, wrong: $('mWrong').value.trim(), right: $('mRight').value.trim(), note: $('mNote').value.trim(), resolved: false });
+    save(); closeModal(); renderNotes(); toast('已新增');
+  };
+}
+
+/* ---------------- print ---------------- */
+let prSel = null;
+function renderPrintUI(){
+  if (!prSel) { const last = state.days[state.days.length - 1]; prSel = new Set(last ? [last.day] : []); }
+  document.querySelectorAll('#prLayout button').forEach(b => b.classList.toggle('on', b.dataset.l === ui.prLayout));
+  const hints = { list: '英文、中文、搭配詞、例句完整列出，適合閱讀複習。', test: '遮住中文或英文，印出來自己寫，最後可附解答頁。', reading: '每天一頁：短文＋該天單字＋題目，適合紙本精讀。' };
+  $('prLayoutHint').textContent = hints[ui.prLayout];
+  $('prTestOpts').classList.toggle('hidden', ui.prLayout !== 'test');
+  $('prDays').innerHTML = state.days.map(d => `<label><input type="checkbox" value="${d.day}" ${prSel.has(d.day) ? 'checked' : ''}> Day ${d.day}</label>`).join('') +
+    (state.vocab.some(v => v.day == null) ? `<label><input type="checkbox" value="custom" ${prSel.has('custom') ? 'checked' : ''}> 自訂單字</label>` : '');
+  updatePrintPreview();
+}
+function printWords(){
+  let w = state.vocab.filter(v => (v.day == null ? prSel.has('custom') : prSel.has(v.day)));
+  const st = $('prStatus').value;
+  if (st === 'learning') w = w.filter(v => !isMastered(v));
+  if (st === 'mastered') w = w.filter(isMastered);
+  w.sort((a, b) => (a.day ?? 999) - (b.day ?? 999) || a.id - b.id);
+  if ($('prShuffle').checked) w = shuffle(w);
+  return w;
+}
+function buildPrint(){
+  const words = printWords(); const L = ui.prLayout;
+  const days = state.days.filter(d => prSel.has(d.day));
+  const rangeTxt = days.length ? days.map(d => 'Day ' + d.day).join('、') : '';
+  const head = (t) => `<h1>${t}</h1><div class="sub">${esc(rangeTxt)}${prSel.has('custom') ? '、自訂單字' : ''}・共 ${words.length} 個單字・列印日期 ${today()}</div>`;
+  if (L === 'list') {
+    return head('英文單字講義') + `<table><thead><tr><th style="width:4%">#</th><th style="width:22%">單字</th><th style="width:22%">中文</th><th>搭配詞／例句</th></tr></thead><tbody>` +
+      words.map((v, i) => `<tr><td>${i + 1}</td><td class="pw">${esc(v.word)}</td><td>${esc(v.meaning)}</td><td>${v.collocation ? `<div>🔗 ${esc(v.collocation)}</div>` : ''}${v.example ? `<div class="pe">${esc(v.example)}</div>` : ''}</td></tr>`).join('') + '</tbody></table>';
+  }
+  if (L === 'test') {
+    const hideMeaning = $('prHide').value === 'meaning';
+    let h = head(hideMeaning ? '單字自我測驗：寫出中文意思' : '單字自我測驗：寫出英文') +
+      `<table><thead><tr><th style="width:5%">#</th><th style="width:${hideMeaning ? 26 : 34}%">${hideMeaning ? '單字' : '中文'}</th><th style="width:${hideMeaning ? 34 : 26}%">${hideMeaning ? '中文意思' : '英文'}</th><th>例句（提示）</th></tr></thead><tbody>` +
+      words.map((v, i) => `<tr><td>${i + 1}</td><td class="${hideMeaning ? 'pw' : ''}">${esc(hideMeaning ? v.word : v.meaning)}</td><td style="height:30px"></td><td class="pe">${hideMeaning ? esc(v.example || '') : esc(maskWord(v.example || '', v.word))}</td></tr>`).join('') + '</tbody></table>';
+    if ($('prKey').checked) h += `<div class="key"><h1>解答</h1><table><tbody>` + words.map((v, i) => `<tr><td style="width:5%">${i + 1}</td><td class="pw" style="width:30%">${esc(v.word)}</td><td>${esc(v.meaning)}</td></tr>`).join('') + '</tbody></table></div>';
+    return h;
+  }
+  // reading
+  return days.map(d => {
+    let dw = dayWords(d.day); const st = $('prStatus').value;
+    if (st === 'learning') dw = dw.filter(v => !isMastered(v)); if (st === 'mastered') dw = dw.filter(isMastered);
+    return `<div class="lesson"><h1>Day ${d.day}｜${esc(d.shortTitle || d.topic || '')}</h1>
+      <div class="sub">${esc(d.date || '')}${d.videoTitle ? '・影片：' + esc(d.videoTitle) : ''}</div>
+      ${d.passage ? `<div class="ppass">${esc(d.passage).replace(/\n/g, '<br>')}</div>` : ''}
+      ${d.hints ? `<div class="sub">提示：${esc(d.hints)}</div>` : ''}
+      <h2>本日單字</h2>
+      <table><tbody>${dw.map(v => `<tr><td class="pw" style="width:24%">${esc(v.word)}</td><td style="width:22%">${esc(v.meaning)}</td><td class="pe">${esc(v.example || '')}</td></tr>`).join('')}</tbody></table>
+      ${d.readingQ ? `<h2 style="margin-top:12px">1. ${esc(d.readingQ)}</h2><div class="wline"></div><div class="wline"></div>` : ''}
+      ${d.blankPrompt ? `<h2 style="margin-top:12px">2. ${esc(d.blankPrompt)}</h2>` : ''}
+      ${d.outputPrompt ? `<h2 style="margin-top:12px">3. ${esc(d.outputPrompt)}</h2><div class="wline"></div><div class="wline"></div>` : ''}
+    </div>`;
+  }).join('');
+}
+function maskWord(sentence, word){
+  if (!sentence || !word) return sentence;
+  const re = new RegExp(word.split(/\s+/).map(p => p.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + '\\w*').join('\\s+'), 'gi');
+  return sentence.replace(re, m => '_'.repeat(Math.max(6, m.length)));
+}
+function updatePrintPreview(){
+  const n = ui.prLayout === 'reading' ? state.days.filter(d => prSel.has(d.day)).length + ' 天' : printWords().length + ' 個單字';
+  $('prCount').textContent = '將列印 ' + n;
+  $('printPreview').innerHTML = '<div class="muted" style="margin-bottom:6px">預覽</div>' + buildPrint().replace(/class="lesson"/g, 'class="lesson" style="margin-bottom:18px"');
+}
+function doPrint(){
+  if (!prSel.size) { toast('請至少選一天'); return; }
+  const pa = $('printArea'); pa.style.setProperty('--pfs', $('prFont').value + 'px'); pa.innerHTML = buildPrint();
+  setTimeout(() => window.print(), 50);
+}
+
+/* ---------------- more: import / progress / backup ---------------- */
+function geminiPrompt(){
+  const next = state.days.length ? state.days[state.days.length - 1].day + 1 : 1;
+  return `請幫我準備英文學習 Day ${next} 的內容（日期 ${today()}），我的程度是 B1 往 B2 前進。
+請找一支 5～15 分鐘、適合 B1-B2 的 YouTube 英文影片，主題選生活、時事或職場，不要和之前的主題重複。
+接著依照影片主題提供：10 個高頻單字或片語（含中文、詞性、搭配詞、例句）、一篇約 150～200 字的 B1-B2 短文（自然用到這些單字）、以及 3 題小測驗（1 題閱讀理解、1 題填空、1 題翻譯或造句）。
+
+最後「只輸出一個 JSON 程式碼區塊」，欄位名稱與格式必須完全照下面範例（中文內容用繁體中文）：
+\`\`\`json
+{
+  "day": ${next},
+  "date": "${today()}",
+  "shortTitle": "簡短主題，例如：熬夜與睡眠健康",
+  "topic": "完整主題說明",
+  "videoTitle": "影片標題，約幾分鐘",
+  "videoUrl": "https://www.youtube.com/watch?v=...",
+  "focus": "今天的學習重點",
+  "passage": "英文短文……",
+  "hints": "短文中較難的字：word（中文）、word（中文）",
+  "readingQ": "閱讀理解題（中文提問）",
+  "readingAns": "參考答案重點（中文）",
+  "blankPrompt": "填空句子，空格用 __________ 表示",
+  "blankAnswers": ["第一格答案", "第二格答案"],
+  "outputPrompt": "翻譯或造句題（中文）",
+  "outputSample": "道地的英文示範句",
+  "vocab": [
+    {"word": "sluggish", "meaning": "adj. 遲緩的、沒精神的", "collocation": "feel sluggish", "example": "I feel sluggish after staying up late."}
+  ]
+}
+\`\`\``;
+}
+function extractJSON(text){
+  text = String(text || '').trim();
+  const fence = /```(?:json)?\s*([\s\S]*?)```/i.exec(text); if (fence) text = fence[1].trim();
+  const fo = text.indexOf('{'), fa = text.indexOf('[');
+  let start = fo < 0 ? fa : (fa < 0 ? fo : Math.min(fo, fa));
+  if (start < 0) throw new Error('找不到 JSON 內容');
+  const open = text[start], close = open === '{' ? '}' : ']';
+  const end = text.lastIndexOf(close); if (end < start) throw new Error('JSON 不完整');
+  let s = text.slice(start, end + 1).replace(/[“”]/g, '"').replace(/,\s*([}\]])/g, '$1');
+  return JSON.parse(s);
+}
+function importDay(o){
+  const num = o.day != null && !isNaN(Number(o.day)) ? Number(o.day) : (state.days.length ? state.days[state.days.length - 1].day + 1 : 1);
+  const existing = dayObj(num);
+  const d = { day: num, date: o.date || today(), topic: o.topic || '', shortTitle: o.shortTitle || o.topic || '', videoTitle: o.videoTitle || '', videoUrl: o.videoUrl || '',
+    focus: o.focus || '', passage: o.passage || '', hints: o.hints || '', readingQ: o.readingQ || '', readingAns: o.readingAns || '', blankPrompt: o.blankPrompt || '',
+    blankAnswers: toArr(o.blankAnswers), outputPrompt: o.outputPrompt || '', outputSample: o.outputSample || '',
+    score: existing ? existing.score : null, notes: existing ? existing.notes : '', status: existing ? existing.status : '進行中' };
+  if (existing) Object.assign(existing, d); else state.days.push(d);
+  state.days.sort((a, b) => a.day - b.day);
+  const src = `Day ${num} ${d.shortTitle}`.trim();
+  let added = 0, updated = 0;
+  (o.vocab || o.words || []).forEach(w => {
+    if (!w || !w.word) return;
+    const ex = state.vocab.find(v => v.day === num && v.word.toLowerCase() === String(w.word).toLowerCase());
+    const data = { word: String(w.word).trim(), meaning: w.meaning || '', collocation: w.collocation || '', example: w.example || '', day: num, source: src };
+    if (ex) { Object.assign(ex, data); updated++; } else { state.vocab.push({ id: nextVocabId(), date: d.date, status: '學習中', ...data }); added++; }
+  });
+  return { num, added, updated, replaced: !!existing };
+}
+function doImport(){
+  let obj;
+  try { obj = extractJSON($('importText').value); } catch (e) { $('importMsg').innerHTML = `<span style="color:var(--bad)">❌ 無法讀取：${esc(e.message)}。請確認有貼到 Gemini 回覆裡的 JSON。</span>`; return; }
+  if (obj && Array.isArray(obj.days) && Array.isArray(obj.vocab)) { restoreBackup(obj); $('importText').value = ''; return; }
+  const items = Array.isArray(obj) ? obj : [obj];
+  const res = items.map(importDay); save();
+  ui.day = res[res.length - 1].num;
+  $('importText').value = '';
+  $('importMsg').innerHTML = `<span style="color:var(--ok)">✅ ${res.map(r => `Day ${r.num}${r.replaced ? '（已更新）' : ''}：新增 ${r.added} 個單字${r.updated ? '、更新 ' + r.updated + ' 個' : ''}`).join('；')}</span>`;
+  toast('匯入成功，切到每日聽讀');
+  setTimeout(() => switchTab('lesson'), 700);
+}
+function restoreBackup(obj){
+  const n = normalize(clone(obj));
+  state = { vocab: n.vocab, days: n.days, mistakes: n.mistakes, userAnswers: n.userAnswers || {}, parroto: n.parroto || state.parroto || null };
+  save(); ui.day = null; prSel = null; toast(`已匯入備份：${state.days.length} 天、${state.vocab.length} 個單字`); render();
+}
+function renderMore(){
+  const done = state.days.filter(d => d.status === '已完成');
+  const scores = done.map(d => Number(d.score)).filter(n => !isNaN(n) && n > 0);
+  const avg = scores.length ? (scores.reduce((a, b) => a + b, 0) / scores.length).toFixed(1) : '—';
+  const mastered = state.vocab.filter(isMastered).length;
+  $('kpis').innerHTML = [
+    [state.vocab.length, '總單字'], [mastered, `已掌握（${state.vocab.length ? Math.round(mastered / state.vocab.length * 100) : 0}%）`],
+    [`${done.length}/${state.days.length}`, '完成天數'], [avg, '平均分數']
+  ].map(([n, l]) => `<div class="stat"><div class="n">${n}</div><div class="l">${l}</div></div>`).join('');
+  $('scoreBars').innerHTML = state.days.map(d => { const s = Number(d.score); const ok = d.score != null && !isNaN(s);
+    return `<div class="b"><span class="lab">Day ${d.day}</span><span class="track"><span class="fill" style="width:${ok ? s : 0}%"></span></span><span class="val">${ok ? s : '—'}</span></div>`; }).join('');
+  $('masteryBars').innerHTML = state.days.map(d => { const w = dayWords(d.day), m = w.filter(isMastered).length, t = Math.max(w.length, 1);
+    return `<div class="b"><span class="lab">Day ${d.day}</span><span class="track"><span class="fill" style="width:${m / t * 100}%"></span><span class="fill2" style="width:${(w.length - m) / t * 100}%"></span></span><span class="val">${m}/${w.length}</span></div>`; }).join('');
+  $('promptBox').textContent = geminiPrompt();
+  $('verInfo').textContent = `版本 ${APP_VERSION}・資料存在這台裝置的瀏覽器`;
+}
+function download(name, content, type){
+  const blob = new Blob([content], { type }); const a = document.createElement('a');
+  a.href = URL.createObjectURL(blob); a.download = name; document.body.appendChild(a); a.click(); a.remove();
+  setTimeout(() => URL.revokeObjectURL(a.href), 1000);
+}
+function dayEditForm(){
+  const d = dayObj(ui.day); if (!d) { toast('目前沒有選擇的天'); return; }
+  const o = { ...d, vocab: dayWords(d.day).map(v => ({ word: v.word, meaning: v.meaning, collocation: v.collocation, example: v.example })) };
+  ['score', 'notes', 'status'].forEach(k => delete o[k]);
+  openModal(`<h2>編輯 Day ${d.day}</h2><p class="muted">直接修改 JSON，或把 Gemini 修正後的版本整段貼上。</p>
+    <textarea id="dayJson" style="min-height:50vh;font-family:ui-monospace,monospace;font-size:12px">${esc(JSON.stringify(o, null, 2))}</textarea>
+    <div class="row" style="margin-top:10px"><span class="grow"></span><button class="btn ghost" data-close>取消</button><button class="btn" id="dayJsonSave">儲存</button></div>`);
+  $('dayJsonSave').onclick = () => {
+    try { const j = extractJSON($('dayJson').value); j.day = d.day;
+      const keepWords = new Set((j.vocab || []).map(w => String(w.word || '').toLowerCase()));
+      state.vocab = state.vocab.filter(v => v.day !== d.day || keepWords.has(v.word.toLowerCase()));
+      importDay(j); save(); closeModal(); render(); toast('已更新');
+    } catch (e) { toast('JSON 格式錯誤：' + e.message); }
+  };
+}
+
+/* ---------------- modal ---------------- */
+function openModal(html){ $('modalBody').innerHTML = html; $('modal').classList.add('show'); }
+function closeModal(){ $('modal').classList.remove('show'); }
+
+function toggleMaster(id){
+  const v = state.vocab.find(x => x.id === id); if (!v) return;
+  v.status = isMastered(v) ? '學習中' : '已掌握'; save();
+}
+
+/* ---------------- events ---------------- */
+document.addEventListener('click', e => {
+  const t = e.target.closest('[data-say],[data-master],[data-open],[data-close],[data-reveal],[data-day],[data-editword],[data-opt],[data-mres],[data-mdel],mark[data-w]');
+  if (!t) return;
+  if (t.dataset.say !== undefined) { e.stopPropagation(); speak(t.dataset.say); return; }
+  if (t.dataset.master) { toggleMaster(Number(t.dataset.master)); if (t.dataset.close !== undefined) closeModal(); render(); return; }
+  if (t.dataset.open) { wordModal(Number(t.dataset.open)); return; }
+  if (t.dataset.editword) { const v = state.vocab.find(x => x.id === Number(t.dataset.editword)); wordForm(v); return; }
+  if (t.dataset.close !== undefined) { closeModal(); return; }
+  if (t.dataset.reveal) { $(t.dataset.reveal).classList.toggle('show'); return; }
+  if (t.dataset.day) { ui.day = Number(t.dataset.day); stopSpeak(); renderLesson(); return; }
+  if (t.dataset.opt) {
+    if (practice.answered) return;
+    const ok = Number(t.dataset.opt) === practice.cur.id;
+    document.querySelectorAll('[data-opt]').forEach(b => { if (Number(b.dataset.opt) === practice.cur.id) b.classList.add('good'); });
+    if (!ok) t.classList.add('badv'); gradeQuiz(ok); return;
+  }
+  if (t.dataset.mres) { const m = state.mistakes.find(x => x.id === t.dataset.mres); m.resolved = !m.resolved; save(); renderNotes(); return; }
+  if (t.dataset.mdel) { if (!t.dataset.armed) { t.dataset.armed = 1; t.textContent = '確定?'; t.style.width = 'auto'; return; } state.mistakes = state.mistakes.filter(x => x.id !== t.dataset.mdel); save(); renderNotes(); return; }
+  if (t.matches('mark[data-w]')) { const w = state.vocab.find(v => v.day === ui.day && v.word.toLowerCase() === t.dataset.w.toLowerCase()) || state.vocab.find(v => v.word.toLowerCase() === t.dataset.w.toLowerCase()); if (w) wordModal(w.id); }
+});
+$('modal').addEventListener('click', e => { if (e.target.id === 'modal') closeModal(); });
+$('tabs').addEventListener('click', e => { const b = e.target.closest('button'); if (b) switchTab(b.dataset.t); });
+$('speedBox').addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return; ui.rate = Number(b.dataset.r); document.querySelectorAll('#speedBox button').forEach(x => x.classList.toggle('on', x === b)); toast('朗讀速度 ' + b.textContent); });
+
+$('lessonBody').addEventListener('click', e => {
+  const d = dayObj(ui.day); if (!d) return;
+  if (e.target.id === 'readBtn') speak(d.passage);
+  if (e.target.id === 'stopBtn') stopSpeak();
+  if (e.target.id === 'checkBlank') {
+    const ins = [...document.querySelectorAll('.blank')]; const vals = ins.map(i => i.value.trim());
+    const k = 'day' + d.day; state.userAnswers[k] = { ...(state.userAnswers[k] || {}), q2: vals }; save();
+    let c = 0; ins.forEach((inp, i) => { const ok = norm(vals[i]) === norm(d.blankAnswers[i]); if (ok) c++; inp.classList.toggle('good', ok); inp.classList.toggle('badv', !ok); });
+    $('blankFb').innerHTML = c === ins.length ? '<span style="color:var(--ok);font-weight:700">全對！🎉</span>' : `<span style="color:var(--bad)">答對 ${c}/${ins.length}，正解：${esc(d.blankAnswers.join(' / '))}</span>`;
+  }
+  if (e.target.id === 'doneBtn') {
+    const raw = $('scoreIn').value; if (raw !== '') { const n = Math.max(0, Math.min(100, parseInt(raw, 10))); if (!isNaN(n)) d.score = n; }
+    d.status = '已完成'; d.notes = $('notesIn').value.trim(); save(); toast(`Day ${d.day} 已完成 👏`); renderLesson();
+  }
+  if (e.target.id === 'copyForGemini') {
+    const a = state.userAnswers['day' + d.day] || {};
+    const txt = `請批改我 Day ${d.day}（${d.shortTitle}）的作答，給 0-100 分，並指出拼字、詞性、文法與搭配詞的錯誤，用「錯誤句 → 正確句：說明」列出：\n\n1. ${d.readingQ}\n我的答案：${a.q1 || ''}\n\n2. ${d.blankPrompt}\n我的答案：${(a.q2 || []).join(' / ')}\n\n3. ${d.outputPrompt}\n我的答案：${a.q3 || ''}`;
+    copyText(txt).then(() => toast('已複製，貼到 Gemini 即可'));
+  }
+});
+$('lessonBody').addEventListener('input', e => {
+  const d = dayObj(ui.day); if (!d) return; const k = 'day' + d.day;
+  if (e.target.dataset.q) { state.userAnswers[k] = { ...(state.userAnswers[k] || {}), [e.target.dataset.q]: e.target.value }; save(); }
+  if (e.target.classList.contains('blank')) { state.userAnswers[k] = { ...(state.userAnswers[k] || {}), q2: [...document.querySelectorAll('.blank')].map(i => i.value) }; save(); }
+  if (e.target.id === 'notesIn') { d.notes = e.target.value; save(); }
+});
+
+$('vSearch').addEventListener('input', e => { ui.vq = e.target.value; renderVocab(); });
+$('vDay').addEventListener('change', e => { ui.vday = e.target.value; renderVocab(); });
+$('vStatus').addEventListener('change', e => { ui.vstatus = e.target.value; renderVocab(); });
+$('vAddBtn').addEventListener('click', () => wordForm(null));
+
+$('pMode').addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return; ui.pmode = b.dataset.m; renderPractice(true); });
+$('pScope').addEventListener('change', e => { ui.pscope = e.target.value; renderPractice(true); });
+
+$('mFilter').addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return; ui.mfilter = b.dataset.f; renderNotes(); });
+$('mAddBtn').addEventListener('click', mistakeForm);
+
+$('prLayout').addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return; ui.prLayout = b.dataset.l; renderPrintUI(); });
+$('prDays').addEventListener('change', e => { const v = e.target.value === 'custom' ? 'custom' : Number(e.target.value); e.target.checked ? prSel.add(v) : prSel.delete(v); updatePrintPreview(); });
+['prStatus', 'prHide', 'prKey', 'prFont', 'prShuffle'].forEach(id => $(id).addEventListener('change', updatePrintPreview));
+$('prAll').onclick = () => { prSel = new Set(state.days.map(d => d.day)); if (state.vocab.some(v => v.day == null)) prSel.add('custom'); renderPrintUI(); };
+$('prNone').onclick = () => { prSel = new Set(); renderPrintUI(); };
+$('prLatest').onclick = () => { prSel = null; renderPrintUI(); };
+$('prGo').onclick = doPrint;
+
+function copyText(t){
+  if (navigator.clipboard && window.isSecureContext) return navigator.clipboard.writeText(t);
+  const ta = document.createElement('textarea'); ta.value = t; document.body.appendChild(ta); ta.select(); try { document.execCommand('copy'); } catch (e) {} ta.remove(); return Promise.resolve();
+}
+$('copyPromptBtn').onclick = () => copyText(geminiPrompt()).then(() => toast('已複製指令，貼到 Gemini'));
+$('showPromptBtn').onclick = () => $('promptBox').classList.toggle('hidden');
+$('pasteBtn').onclick = async () => { try { $('importText').value = await navigator.clipboard.readText(); } catch (e) { toast('無法讀取剪貼簿，請長按輸入框貼上'); } };
+$('importBtn').onclick = doImport;
+$('expJson').onclick = () => { download(`english_coach_backup_${today()}.json`, JSON.stringify(state, null, 2), 'application/json'); toast('已匯出備份'); };
+$('expCsv').onclick = () => {
+  const q = s => `"${String(s == null ? '' : s).replace(/"/g, '""')}"`;
+  const rows = state.vocab.map(v => [v.day ?? '', v.word, v.meaning, v.collocation, v.example, v.status].map(q).join(','));
+  download(`english_vocab_${today()}.csv`, '﻿' + ['Day,Word,Meaning,Collocation,Example,Status', ...rows].join('\n'), 'text/csv;charset=utf-8');
+};
+$('impFile').addEventListener('change', e => {
+  const f = e.target.files[0]; if (!f) return; const r = new FileReader();
+  r.onload = () => { try { const o = JSON.parse(r.result); if (o && Array.isArray(o.days) && Array.isArray(o.vocab)) restoreBackup(o); else { $('importText').value = r.result; doImport(); } } catch (err) { toast('檔案格式不正確'); } e.target.value = ''; };
+  r.readAsText(f);
+});
+$('editDayBtn').onclick = dayEditForm;
+$('delDayBtn').onclick = () => { const d = dayObj(ui.day); if (!d) return; if (!confirmInline('delDayBtn')) return;
+  state.days = state.days.filter(x => x.day !== d.day); state.vocab = state.vocab.filter(v => v.day !== d.day); delete state.userAnswers['day' + d.day]; save(); ui.day = null; toast(`已刪除 Day ${d.day}`); render(); };
+$('resetBtn').onclick = () => { if (!confirmInline('resetBtn')) return; state = seedState(); save(); ui.day = null; prSel = null; toast('已重設為初始內容'); render(); };
+
+/* ---------------- init ---------------- */
+switchTab('lesson');
+if ('serviceWorker' in navigator && location.protocol === 'https:') navigator.serviceWorker.register('sw.js').catch(() => {});
+</script>
+</body>
+</html>

@@ -92,5 +92,99 @@
     "example": "Let's touch base on Friday to check our progress."
    }
   ]
+ },
+ {
+  "day": 11,
+  "date": "2026-12-15",
+  "shortTitle": "運動習慣與上健身房",
+  "topic": "階段一：一般會話與時事（養成運動習慣、上健身房與久坐生活）",
+  "videoTitle": "Let's Learn English at the Gym!（Learn English with Bob the Canadian，約 8 分鐘，有英文字幕）",
+  "videoUrl": "https://www.youtube.com/watch?v=8vuzfcVel6I",
+  "focus": "12 個運動健身高頻字＋B1-B2 短文閱讀與 3 題小測驗（複習盲區：benefit 當動詞直接接受詞不加 for、pay off 用主動語態、feel 後接形容詞）",
+  "passage": "Every January, gyms are suddenly full. People sign up for a membership, buy new trainers, and promise themselves that this year will be different. By March, however, many of them have quietly given up. Why is it so hard to stick with exercise?\n\nOne reason is that many of us lead a sedentary lifestyle. We sit at a desk all day and then sit on the sofa all evening, so our bodies are simply not used to moving. When beginners finally start, they often choose workouts that are far too intense. The next morning, their legs are so sore that they can hardly climb the stairs, and they quickly lose interest.\n\nFitness coaches suggest a smarter approach. First, always warm up for five to ten minutes, and stretch after you finish. This lowers the risk of injury. Second, start small and increase the difficulty gradually. Twenty minutes of light cardio, such as fast walking or cycling, three times a week is a great beginning. Third, find an activity you actually enjoy. If you hate running, try dancing, swimming, or a team sport instead.\n\nFinally, remember that staying motivated is not about willpower alone. Working out with a friend, tracking your progress, or exercising at the same time every day can make a big difference. After all, the best workout is the one you will still be doing next year.",
+  "hints": "sign up for（報名、註冊）、trainers（英式：運動鞋）、lose interest（失去興趣）、injury（受傷）、willpower（意志力）、track（追蹤、記錄）",
+  "readingQ": "根據短文，為什麼很多初學者很快就放棄運動？健身教練提出了哪三個建議？",
+  "readingAns": "原因：平常久坐、身體不習慣活動；一開始就選太激烈的運動，隔天肌肉痠痛而失去興趣。建議：① 運動前暖身、運動後伸展，降低受傷風險；② 從小量開始、逐漸增加難度（例如每週三次、每次 20 分鐘輕度有氧）；③ 找自己真正喜歡的運動。",
+  "blankPrompt": "I signed up for a gym __________ last month, and this time I'm determined to __________ it instead of giving up after two weeks.",
+  "blankAnswers": [
+   "membership",
+   "stick with"
+  ],
+  "outputPrompt": "翻譯成英文：「規律運動對我的健康有益，而且長期來看一定會有回報。每次做完激烈的運動，我都覺得全身痠痛。」（注意 benefit、pay off、feel 的用法）",
+  "outputSample": "Working out regularly benefits my health, and it will definitely pay off in the long run. I always feel sore all over after an intense workout.",
+  "vocab": [
+   {
+    "word": "work out",
+    "meaning": "phr. v. 運動、健身（名詞 workout 為「一次鍛鍊」）",
+    "collocation": "work out at the gym / work out regularly / a hard workout",
+    "example": "I try to work out at least three times a week before dinner."
+   },
+   {
+    "word": "warm up",
+    "meaning": "phr. v. 暖身（名詞 warm-up）",
+    "collocation": "warm up before exercise / a five-minute warm-up",
+    "example": "Always warm up for a few minutes before you start running."
+   },
+   {
+    "word": "stretch",
+    "meaning": "v./n. 伸展、拉筋",
+    "collocation": "stretch your legs / do some stretches / stretch after a workout",
+    "example": "She stretches for ten minutes every night to relax her back."
+   },
+   {
+    "word": "sedentary",
+    "meaning": "adj. 久坐不動的",
+    "collocation": "a sedentary lifestyle / sedentary job / sedentary work",
+    "example": "Office workers with a sedentary job should get up and walk around every hour."
+   },
+   {
+    "word": "cardio",
+    "meaning": "n. 有氧運動",
+    "collocation": "do cardio / light cardio / a cardio workout",
+    "example": "I usually do 20 minutes of cardio on the treadmill before lifting weights."
+   },
+   {
+    "word": "sore",
+    "meaning": "adj. 痠痛的",
+    "collocation": "feel sore / sore muscles / a sore throat",
+    "example": "My arms still feel sore two days after my first yoga class."
+   },
+   {
+    "word": "motivated",
+    "meaning": "adj. 有動力的、積極的",
+    "collocation": "stay motivated / feel motivated / highly motivated",
+    "example": "Joining a running club helps me stay motivated when the weather is cold."
+   },
+   {
+    "word": "stick with",
+    "meaning": "phr. v. 堅持（做某事）、持續下去",
+    "collocation": "stick with a plan / stick with it / stick with a habit",
+    "example": "Learning a new skill is hard at first, but if you stick with it, it gets easier."
+   },
+   {
+    "word": "gradually",
+    "meaning": "adv. 逐漸地、慢慢地",
+    "collocation": "gradually increase / gradually improve / change gradually",
+    "example": "Gradually increase your running distance by about ten percent each week."
+   },
+   {
+    "word": "intense",
+    "meaning": "adj. 激烈的、強烈的",
+    "collocation": "an intense workout / intense pressure / intense competition",
+    "example": "The class was so intense that I was out of breath after ten minutes."
+   },
+   {
+    "word": "membership",
+    "meaning": "n. 會員資格、會籍",
+    "collocation": "a gym membership / cancel a membership / membership fee",
+    "example": "He bought a one-year gym membership but only went five times."
+   },
+   {
+    "word": "give up",
+    "meaning": "phr. v. 放棄；戒掉",
+    "collocation": "give up easily / give up on something / give up sugar",
+    "example": "Don't give up just because you missed one workout."
+   }
+  ]
  }
 ]

@@ -186,5 +186,99 @@
     "example": "Don't give up just because you missed one workout."
    }
   ]
+ },
+ {
+  "day": 12,
+  "date": "2026-12-16",
+  "shortTitle": "社群媒體與假新聞",
+  "topic": "階段一：一般會話與時事（社群媒體、假新聞與媒體識讀）",
+  "videoTitle": "Fake News: Fact & Fiction - Episode 1: The meaning of ‘fake news’（BBC Learning English，約 9 分鐘，有英文字幕）",
+  "videoUrl": "https://www.youtube.com/watch?v=8X5B93C6OKI",
+  "focus": "12 個媒體識讀與假新聞高頻字＋B1-B2 短文閱讀與 3 題小測驗（複習盲區：benefit 當動詞直接接受詞不加 for、pay off 用主動語態、feel 後接形容詞、泛指名詞不加 the）",
+  "passage": "Every day, millions of us scroll through our social media feeds and see dozens of news stories in just a few minutes. Some are true, but a surprising number are not. Misinformation, or false and inaccurate information, can spread faster than ever, especially when a shocking story goes viral overnight.\n\nPart of the problem is clickbait. Some websites write dramatic headlines such as \"You won't believe what scientists just found!\" because they want clicks, not because the story is accurate. Many people share a post after reading only the headline, and that is exactly how false stories mislead thousands of readers.\n\nSo how can we protect ourselves? First, be a little skeptical. If a story makes you feel very angry or very excited, stop and think before you press \"share.\" Second, check where the information comes from. A credible source, such as a well-known news organisation or an official website, is usually more trustworthy than an anonymous account. Third, remember that even real news can be biased, so compare how two or three outlets report the same event.\n\nFinally, take a minute to verify the facts. Professional fact-check websites can quickly tell you whether a viral claim is true. Being careful online takes a little extra effort, but it helps stop false stories from spreading, and it makes the internet a better place for everyone.",
+  "hints": "feed（社群動態消息）、inaccurate（不正確的）、trustworthy（值得信賴的）、anonymous（匿名的）、outlet（媒體、新聞機構）、claim（說法、聲稱）",
+  "readingQ": "根據短文，假訊息為什麼會傳得這麼快？作者提出了哪四個保護自己的方法？",
+  "readingAns": "原因：吸睛的聳動故事一夜爆紅；標題黨用誇張標題騙點擊，很多人只看標題就轉發。方法：(1) 保持懷疑，情緒很激動時先停下來再分享；(2) 確認資訊來源，可信的來源（知名新聞機構、官方網站）比匿名帳號可靠；(3) 真新聞也可能有偏見，比較兩三家媒體的報導；(4) 花一分鐘到事實查核網站查證。",
+  "blankPrompt": "Before you share a story that has __________ overnight, take a minute to __________ the facts on a fact-checking website.",
+  "blankAnswers": [
+   "gone viral",
+   "verify"
+  ],
+  "outputPrompt": "翻譯成英文：「學會辨別假訊息對每個人都有益，長期來看一定會有回報。每次看到聳動的標題，我都覺得很困惑。」（注意 benefit、pay off、feel 的用法，以及泛指的 misinformation 不加 the）",
+  "outputSample": "Learning to spot misinformation benefits everyone, and it will definitely pay off in the long run. I always feel confused when I see a shocking headline.",
+  "vocab": [
+   {
+    "word": "misinformation",
+    "meaning": "n.（不可數）錯誤資訊、假訊息",
+    "collocation": "spread misinformation / online misinformation / fight misinformation",
+    "example": "Misinformation about the new vaccine spread quickly on social media."
+   },
+   {
+    "word": "scroll through",
+    "meaning": "phr. v. 滑（手機、頁面）瀏覽",
+    "collocation": "scroll through your feed / scroll through social media / scroll through photos",
+    "example": "I often scroll through the news on my phone during my commute."
+   },
+   {
+    "word": "go viral",
+    "meaning": "phr. 爆紅、在網路上瘋傳",
+    "collocation": "a video goes viral / go viral overnight / a viral post",
+    "example": "Her funny cooking video went viral and got two million views in a day."
+   },
+   {
+    "word": "clickbait",
+    "meaning": "n.（不可數）騙點擊的標題或內容、標題黨",
+    "collocation": "clickbait headlines / fall for clickbait / pure clickbait",
+    "example": "Don't fall for clickbait; the real story is usually much less exciting."
+   },
+   {
+    "word": "headline",
+    "meaning": "n. 新聞標題；（複數）頭條新聞",
+    "collocation": "a shocking headline / read the headlines / make headlines",
+    "example": "The story made headlines all over the world last week."
+   },
+   {
+    "word": "mislead",
+    "meaning": "v. 誤導（過去式 misled；形容詞 misleading）",
+    "collocation": "mislead the public / mislead readers / a misleading title",
+    "example": "The advertisement misled customers into thinking the product was free."
+   },
+   {
+    "word": "skeptical",
+    "meaning": "adj. 懷疑的、存疑的（英式拼法 sceptical）",
+    "collocation": "be skeptical of/about / remain skeptical / a skeptical reader",
+    "example": "I'm skeptical about stories that don't name their sources."
+   },
+   {
+    "word": "credible",
+    "meaning": "adj. 可信的、可靠的",
+    "collocation": "a credible source / credible evidence / highly credible",
+    "example": "Make sure your report is based on credible sources."
+   },
+   {
+    "word": "biased",
+    "meaning": "adj. 有偏見的、偏頗的",
+    "collocation": "biased reporting / be biased against/toward / a biased opinion",
+    "example": "Some newspapers are biased toward one political party."
+   },
+   {
+    "word": "verify",
+    "meaning": "v. 查證、核實",
+    "collocation": "verify the facts / verify information / verify a claim",
+    "example": "Journalists must verify a claim before they publish it."
+   },
+   {
+    "word": "fact-check",
+    "meaning": "v./n. 事實查核",
+    "collocation": "fact-check a story / fact-check websites / a quick fact-check",
+    "example": "Before you share that post, fact-check it on a reliable website."
+   },
+   {
+    "word": "spread",
+    "meaning": "v./n. 散播、擴散（三態同形 spread）",
+    "collocation": "spread rumours / spread quickly / the spread of fake news",
+    "example": "Rumours spread quickly in a small office."
+   }
+  ]
  }
 ]

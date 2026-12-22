@@ -1,284 +1,379 @@
 [
- {
-  "day": 10,
-  "date": "2026-12-14",
-  "shortTitle": "遠距與混合辦公",
-  "topic": "階段一：一般會話與時事（遠距工作與混合辦公新常態）",
-  "videoTitle": "Is Remote Work Good for Me?（Two Cents / PBS，約 7 分鐘，有英文字幕）",
-  "videoUrl": "https://www.youtube.com/watch?v=gtFYXBNgZzA",
-  "focus": "12 個遠距與混合辦公高頻字＋B1-B2 短文閱讀與 3 題小測驗（含 Day 2 盲區：feel 後接形容詞；get used to 後接 V-ing）",
-  "passage": "When the pandemic forced offices to close, millions of people learned to work from their kitchen tables. Several years later, many companies have settled on a hybrid model: employees spend two or three days in the office and work from home for the rest of the week.\n\nFor many workers, the biggest benefit is saying goodbye to a long commute. Instead of sitting in traffic for an hour, they can exercise, cook breakfast, or simply sleep a little longer. A flexible schedule also helps parents juggle work and family responsibilities, and some people say they are more productive at home because there are fewer interruptions.\n\nHowever, remote work has its downsides. Without colleagues around, some employees feel isolated, especially if they live alone. It can also be hard to switch off at the end of the day when your laptop is always on the dining table. That is why experts recommend that remote workers set boundaries, such as turning off notifications after 7 p.m.\n\nMany managers believe that some tasks still work better face-to-face. Brainstorming new ideas and training new staff are easier when people can collaborate in the same room. To stay connected, many teams touch base with a short video call every morning.\n\nWhether you love it or hate it, hybrid work seems here to stay, so most of us will simply have to get used to it.",
-  "hints": "settle on（決定採用）、downside（缺點）、interruption（打擾、中斷）、notification（通知）、brainstorm（腦力激盪）、here to stay（會一直存在下去）",
-  "readingQ": "根據短文，專家建議在家工作的人怎麼做，才不會下班後還放不下工作？請說出文中舉的例子。",
-  "readingAns": "專家建議要 set boundaries（設立界線），例如晚上 7 點以後關掉通知（turning off notifications after 7 p.m.）。",
-  "blankPrompt": "Thanks to a shorter __________, I have more time in the morning, but it took me a while to __________ working without my colleagues around.",
-  "blankAnswers": [
-   "commute",
-   "get used to"
-  ],
-  "outputPrompt": "請翻譯：「在家工作幫我省下通勤時間，但有時候我會覺得很孤立，所以我每週會和同事面對面見一次。」",
-  "outputSample": "Working from home saves me commuting time, but sometimes I feel isolated, so I meet my colleagues face-to-face once a week.",
-  "vocab": [
-   {
-    "word": "commute",
-    "meaning": "n./v. 通勤",
-    "collocation": "a long commute / a daily commute / commute to work",
-    "example": "My daily commute takes about 40 minutes by MRT."
-   },
-   {
-    "word": "hybrid",
-    "meaning": "adj. 混合的（進辦公室＋遠距）",
-    "collocation": "hybrid work / a hybrid schedule / a hybrid model",
-    "example": "Our company switched to a hybrid schedule last year."
-   },
-   {
-    "word": "flexible",
-    "meaning": "adj. 有彈性的",
-    "collocation": "flexible hours / a flexible schedule",
-    "example": "Flexible hours let me avoid the morning rush."
-   },
-   {
-    "word": "productive",
-    "meaning": "adj. 有效率的、有生產力的",
-    "collocation": "stay productive / a productive day",
-    "example": "I'm most productive in the morning, so I do the hardest tasks first."
-   },
-   {
-    "word": "isolated",
-    "meaning": "adj. 孤立的、與人隔絕的",
-    "collocation": "feel isolated / socially isolated",
-    "example": "Working alone at home all week can make people feel isolated."
-   },
-   {
-    "word": "set boundaries",
-    "meaning": "phr. 設立界線",
-    "collocation": "set boundaries at work / set clear boundaries with your boss",
-    "example": "I set boundaries by not answering work emails on weekends."
-   },
-   {
-    "word": "face-to-face",
-    "meaning": "adj./adv. 面對面（的）",
-    "collocation": "a face-to-face meeting / talk face-to-face",
-    "example": "Some problems are much easier to solve face-to-face."
-   },
-   {
-    "word": "collaborate",
-    "meaning": "v. 合作、協作",
-    "collocation": "collaborate with colleagues / collaborate on a project",
-    "example": "Our team collaborates on most projects through shared documents."
-   },
-   {
-    "word": "get used to",
-    "meaning": "phr. 習慣於（後接名詞或 V-ing）",
-    "collocation": "get used to working from home / get used to the new system",
-    "example": "It took me a month to get used to working from home."
-   },
-   {
-    "word": "juggle",
-    "meaning": "v. 同時兼顧（多件事）",
-    "collocation": "juggle work and family / juggle several tasks",
-    "example": "Many parents juggle work and childcare every day."
-   },
-   {
-    "word": "switch off",
-    "meaning": "phr. v. 放下工作、讓腦袋休息",
-    "collocation": "switch off after work / find it hard to switch off",
-    "example": "I go for a walk after work to help me switch off."
-   },
-   {
-    "word": "touch base (with)",
-    "meaning": "phr. 簡短聯繫、確認一下進度",
-    "collocation": "touch base with the team / touch base later",
-    "example": "Let's touch base on Friday to check our progress."
-   }
-  ]
- },
- {
-  "day": 11,
-  "date": "2026-12-15",
-  "shortTitle": "運動習慣與上健身房",
-  "topic": "階段一：一般會話與時事（養成運動習慣、上健身房與久坐生活）",
-  "videoTitle": "Let's Learn English at the Gym!（Learn English with Bob the Canadian，約 8 分鐘，有英文字幕）",
-  "videoUrl": "https://www.youtube.com/watch?v=8vuzfcVel6I",
-  "focus": "12 個運動健身高頻字＋B1-B2 短文閱讀與 3 題小測驗（複習盲區：benefit 當動詞直接接受詞不加 for、pay off 用主動語態、feel 後接形容詞）",
-  "passage": "Every January, gyms are suddenly full. People sign up for a membership, buy new trainers, and promise themselves that this year will be different. By March, however, many of them have quietly given up. Why is it so hard to stick with exercise?\n\nOne reason is that many of us lead a sedentary lifestyle. We sit at a desk all day and then sit on the sofa all evening, so our bodies are simply not used to moving. When beginners finally start, they often choose workouts that are far too intense. The next morning, their legs are so sore that they can hardly climb the stairs, and they quickly lose interest.\n\nFitness coaches suggest a smarter approach. First, always warm up for five to ten minutes, and stretch after you finish. This lowers the risk of injury. Second, start small and increase the difficulty gradually. Twenty minutes of light cardio, such as fast walking or cycling, three times a week is a great beginning. Third, find an activity you actually enjoy. If you hate running, try dancing, swimming, or a team sport instead.\n\nFinally, remember that staying motivated is not about willpower alone. Working out with a friend, tracking your progress, or exercising at the same time every day can make a big difference. After all, the best workout is the one you will still be doing next year.",
-  "hints": "sign up for（報名、註冊）、trainers（英式：運動鞋）、lose interest（失去興趣）、injury（受傷）、willpower（意志力）、track（追蹤、記錄）",
-  "readingQ": "根據短文，為什麼很多初學者很快就放棄運動？健身教練提出了哪三個建議？",
-  "readingAns": "原因：平常久坐、身體不習慣活動；一開始就選太激烈的運動，隔天肌肉痠痛而失去興趣。建議：① 運動前暖身、運動後伸展，降低受傷風險；② 從小量開始、逐漸增加難度（例如每週三次、每次 20 分鐘輕度有氧）；③ 找自己真正喜歡的運動。",
-  "blankPrompt": "I signed up for a gym __________ last month, and this time I'm determined to __________ it instead of giving up after two weeks.",
-  "blankAnswers": [
-   "membership",
-   "stick with"
-  ],
-  "outputPrompt": "翻譯成英文：「規律運動對我的健康有益，而且長期來看一定會有回報。每次做完激烈的運動，我都覺得全身痠痛。」（注意 benefit、pay off、feel 的用法）",
-  "outputSample": "Working out regularly benefits my health, and it will definitely pay off in the long run. I always feel sore all over after an intense workout.",
-  "vocab": [
-   {
-    "word": "work out",
-    "meaning": "phr. v. 運動、健身（名詞 workout 為「一次鍛鍊」）",
-    "collocation": "work out at the gym / work out regularly / a hard workout",
-    "example": "I try to work out at least three times a week before dinner."
-   },
-   {
-    "word": "warm up",
-    "meaning": "phr. v. 暖身（名詞 warm-up）",
-    "collocation": "warm up before exercise / a five-minute warm-up",
-    "example": "Always warm up for a few minutes before you start running."
-   },
-   {
-    "word": "stretch",
-    "meaning": "v./n. 伸展、拉筋",
-    "collocation": "stretch your legs / do some stretches / stretch after a workout",
-    "example": "She stretches for ten minutes every night to relax her back."
-   },
-   {
-    "word": "sedentary",
-    "meaning": "adj. 久坐不動的",
-    "collocation": "a sedentary lifestyle / sedentary job / sedentary work",
-    "example": "Office workers with a sedentary job should get up and walk around every hour."
-   },
-   {
-    "word": "cardio",
-    "meaning": "n. 有氧運動",
-    "collocation": "do cardio / light cardio / a cardio workout",
-    "example": "I usually do 20 minutes of cardio on the treadmill before lifting weights."
-   },
-   {
-    "word": "sore",
-    "meaning": "adj. 痠痛的",
-    "collocation": "feel sore / sore muscles / a sore throat",
-    "example": "My arms still feel sore two days after my first yoga class."
-   },
-   {
-    "word": "motivated",
-    "meaning": "adj. 有動力的、積極的",
-    "collocation": "stay motivated / feel motivated / highly motivated",
-    "example": "Joining a running club helps me stay motivated when the weather is cold."
-   },
-   {
-    "word": "stick with",
-    "meaning": "phr. v. 堅持（做某事）、持續下去",
-    "collocation": "stick with a plan / stick with it / stick with a habit",
-    "example": "Learning a new skill is hard at first, but if you stick with it, it gets easier."
-   },
-   {
-    "word": "gradually",
-    "meaning": "adv. 逐漸地、慢慢地",
-    "collocation": "gradually increase / gradually improve / change gradually",
-    "example": "Gradually increase your running distance by about ten percent each week."
-   },
-   {
-    "word": "intense",
-    "meaning": "adj. 激烈的、強烈的",
-    "collocation": "an intense workout / intense pressure / intense competition",
-    "example": "The class was so intense that I was out of breath after ten minutes."
-   },
-   {
-    "word": "membership",
-    "meaning": "n. 會員資格、會籍",
-    "collocation": "a gym membership / cancel a membership / membership fee",
-    "example": "He bought a one-year gym membership but only went five times."
-   },
-   {
-    "word": "give up",
-    "meaning": "phr. v. 放棄；戒掉",
-    "collocation": "give up easily / give up on something / give up sugar",
-    "example": "Don't give up just because you missed one workout."
-   }
-  ]
- },
- {
-  "day": 12,
-  "date": "2026-12-16",
-  "shortTitle": "社群媒體與假新聞",
-  "topic": "階段一：一般會話與時事（社群媒體、假新聞與媒體識讀）",
-  "videoTitle": "Fake News: Fact & Fiction - Episode 1: The meaning of ‘fake news’（BBC Learning English，約 9 分鐘，有英文字幕）",
-  "videoUrl": "https://www.youtube.com/watch?v=8X5B93C6OKI",
-  "focus": "12 個媒體識讀與假新聞高頻字＋B1-B2 短文閱讀與 3 題小測驗（複習盲區：benefit 當動詞直接接受詞不加 for、pay off 用主動語態、feel 後接形容詞、泛指名詞不加 the）",
-  "passage": "Every day, millions of us scroll through our social media feeds and see dozens of news stories in just a few minutes. Some are true, but a surprising number are not. Misinformation, or false and inaccurate information, can spread faster than ever, especially when a shocking story goes viral overnight.\n\nPart of the problem is clickbait. Some websites write dramatic headlines such as \"You won't believe what scientists just found!\" because they want clicks, not because the story is accurate. Many people share a post after reading only the headline, and that is exactly how false stories mislead thousands of readers.\n\nSo how can we protect ourselves? First, be a little skeptical. If a story makes you feel very angry or very excited, stop and think before you press \"share.\" Second, check where the information comes from. A credible source, such as a well-known news organisation or an official website, is usually more trustworthy than an anonymous account. Third, remember that even real news can be biased, so compare how two or three outlets report the same event.\n\nFinally, take a minute to verify the facts. Professional fact-check websites can quickly tell you whether a viral claim is true. Being careful online takes a little extra effort, but it helps stop false stories from spreading, and it makes the internet a better place for everyone.",
-  "hints": "feed（社群動態消息）、inaccurate（不正確的）、trustworthy（值得信賴的）、anonymous（匿名的）、outlet（媒體、新聞機構）、claim（說法、聲稱）",
-  "readingQ": "根據短文，假訊息為什麼會傳得這麼快？作者提出了哪四個保護自己的方法？",
-  "readingAns": "原因：吸睛的聳動故事一夜爆紅；標題黨用誇張標題騙點擊，很多人只看標題就轉發。方法：(1) 保持懷疑，情緒很激動時先停下來再分享；(2) 確認資訊來源，可信的來源（知名新聞機構、官方網站）比匿名帳號可靠；(3) 真新聞也可能有偏見，比較兩三家媒體的報導；(4) 花一分鐘到事實查核網站查證。",
-  "blankPrompt": "Before you share a story that has __________ overnight, take a minute to __________ the facts on a fact-checking website.",
-  "blankAnswers": [
-   "gone viral",
-   "verify"
-  ],
-  "outputPrompt": "翻譯成英文：「學會辨別假訊息對每個人都有益，長期來看一定會有回報。每次看到聳動的標題，我都覺得很困惑。」（注意 benefit、pay off、feel 的用法，以及泛指的 misinformation 不加 the）",
-  "outputSample": "Learning to spot misinformation benefits everyone, and it will definitely pay off in the long run. I always feel confused when I see a shocking headline.",
-  "vocab": [
-   {
-    "word": "misinformation",
-    "meaning": "n.（不可數）錯誤資訊、假訊息",
-    "collocation": "spread misinformation / online misinformation / fight misinformation",
-    "example": "Misinformation about the new vaccine spread quickly on social media."
-   },
-   {
-    "word": "scroll through",
-    "meaning": "phr. v. 滑（手機、頁面）瀏覽",
-    "collocation": "scroll through your feed / scroll through social media / scroll through photos",
-    "example": "I often scroll through the news on my phone during my commute."
-   },
-   {
-    "word": "go viral",
-    "meaning": "phr. 爆紅、在網路上瘋傳",
-    "collocation": "a video goes viral / go viral overnight / a viral post",
-    "example": "Her funny cooking video went viral and got two million views in a day."
-   },
-   {
-    "word": "clickbait",
-    "meaning": "n.（不可數）騙點擊的標題或內容、標題黨",
-    "collocation": "clickbait headlines / fall for clickbait / pure clickbait",
-    "example": "Don't fall for clickbait; the real story is usually much less exciting."
-   },
-   {
-    "word": "headline",
-    "meaning": "n. 新聞標題；（複數）頭條新聞",
-    "collocation": "a shocking headline / read the headlines / make headlines",
-    "example": "The story made headlines all over the world last week."
-   },
-   {
-    "word": "mislead",
-    "meaning": "v. 誤導（過去式 misled；形容詞 misleading）",
-    "collocation": "mislead the public / mislead readers / a misleading title",
-    "example": "The advertisement misled customers into thinking the product was free."
-   },
-   {
-    "word": "skeptical",
-    "meaning": "adj. 懷疑的、存疑的（英式拼法 sceptical）",
-    "collocation": "be skeptical of/about / remain skeptical / a skeptical reader",
-    "example": "I'm skeptical about stories that don't name their sources."
-   },
-   {
-    "word": "credible",
-    "meaning": "adj. 可信的、可靠的",
-    "collocation": "a credible source / credible evidence / highly credible",
-    "example": "Make sure your report is based on credible sources."
-   },
-   {
-    "word": "biased",
-    "meaning": "adj. 有偏見的、偏頗的",
-    "collocation": "biased reporting / be biased against/toward / a biased opinion",
-    "example": "Some newspapers are biased toward one political party."
-   },
-   {
-    "word": "verify",
-    "meaning": "v. 查證、核實",
-    "collocation": "verify the facts / verify information / verify a claim",
-    "example": "Journalists must verify a claim before they publish it."
-   },
-   {
-    "word": "fact-check",
-    "meaning": "v./n. 事實查核",
-    "collocation": "fact-check a story / fact-check websites / a quick fact-check",
-    "example": "Before you share that post, fact-check it on a reliable website."
-   },
-   {
-    "word": "spread",
-    "meaning": "v./n. 散播、擴散（三態同形 spread）",
-    "collocation": "spread rumours / spread quickly / the spread of fake news",
-    "example": "Rumours spread quickly in a small office."
-   }
-  ]
- }
+  {
+    "day": 10,
+    "date": "2026-12-14",
+    "shortTitle": "遠距與混合辦公",
+    "topic": "階段一：一般會話與時事（遠距工作與混合辦公新常態）",
+    "videoTitle": "Is Remote Work Good for Me?（Two Cents / PBS，約 7 分鐘，有英文字幕）",
+    "videoUrl": "https://www.youtube.com/watch?v=gtFYXBNgZzA",
+    "focus": "12 個遠距與混合辦公高頻字＋B1-B2 短文閱讀與 3 題小測驗（含 Day 2 盲區：feel 後接形容詞；get used to 後接 V-ing）",
+    "passage": "When the pandemic forced offices to close, millions of people learned to work from their kitchen tables. Several years later, many companies have settled on a hybrid model: employees spend two or three days in the office and work from home for the rest of the week.\n\nFor many workers, the biggest benefit is saying goodbye to a long commute. Instead of sitting in traffic for an hour, they can exercise, cook breakfast, or simply sleep a little longer. A flexible schedule also helps parents juggle work and family responsibilities, and some people say they are more productive at home because there are fewer interruptions.\n\nHowever, remote work has its downsides. Without colleagues around, some employees feel isolated, especially if they live alone. It can also be hard to switch off at the end of the day when your laptop is always on the dining table. That is why experts recommend that remote workers set boundaries, such as turning off notifications after 7 p.m.\n\nMany managers believe that some tasks still work better face-to-face. Brainstorming new ideas and training new staff are easier when people can collaborate in the same room. To stay connected, many teams touch base with a short video call every morning.\n\nWhether you love it or hate it, hybrid work seems here to stay, so most of us will simply have to get used to it.",
+    "hints": "settle on（決定採用）、downside（缺點）、interruption（打擾、中斷）、notification（通知）、brainstorm（腦力激盪）、here to stay（會一直存在下去）",
+    "readingQ": "根據短文，專家建議在家工作的人怎麼做，才不會下班後還放不下工作？請說出文中舉的例子。",
+    "readingAns": "專家建議要 set boundaries（設立界線），例如晚上 7 點以後關掉通知（turning off notifications after 7 p.m.）。",
+    "blankPrompt": "Thanks to a shorter __________, I have more time in the morning, but it took me a while to __________ working without my colleagues around.",
+    "blankAnswers": [
+      "commute",
+      "get used to"
+    ],
+    "outputPrompt": "請翻譯：「在家工作幫我省下通勤時間，但有時候我會覺得很孤立，所以我每週會和同事面對面見一次。」",
+    "outputSample": "Working from home saves me commuting time, but sometimes I feel isolated, so I meet my colleagues face-to-face once a week.",
+    "vocab": [
+      {
+        "word": "commute",
+        "meaning": "n./v. 通勤",
+        "collocation": "a long commute / a daily commute / commute to work",
+        "example": "My daily commute takes about 40 minutes by MRT."
+      },
+      {
+        "word": "hybrid",
+        "meaning": "adj. 混合的（進辦公室＋遠距）",
+        "collocation": "hybrid work / a hybrid schedule / a hybrid model",
+        "example": "Our company switched to a hybrid schedule last year."
+      },
+      {
+        "word": "flexible",
+        "meaning": "adj. 有彈性的",
+        "collocation": "flexible hours / a flexible schedule",
+        "example": "Flexible hours let me avoid the morning rush."
+      },
+      {
+        "word": "productive",
+        "meaning": "adj. 有效率的、有生產力的",
+        "collocation": "stay productive / a productive day",
+        "example": "I'm most productive in the morning, so I do the hardest tasks first."
+      },
+      {
+        "word": "isolated",
+        "meaning": "adj. 孤立的、與人隔絕的",
+        "collocation": "feel isolated / socially isolated",
+        "example": "Working alone at home all week can make people feel isolated."
+      },
+      {
+        "word": "set boundaries",
+        "meaning": "phr. 設立界線",
+        "collocation": "set boundaries at work / set clear boundaries with your boss",
+        "example": "I set boundaries by not answering work emails on weekends."
+      },
+      {
+        "word": "face-to-face",
+        "meaning": "adj./adv. 面對面（的）",
+        "collocation": "a face-to-face meeting / talk face-to-face",
+        "example": "Some problems are much easier to solve face-to-face."
+      },
+      {
+        "word": "collaborate",
+        "meaning": "v. 合作、協作",
+        "collocation": "collaborate with colleagues / collaborate on a project",
+        "example": "Our team collaborates on most projects through shared documents."
+      },
+      {
+        "word": "get used to",
+        "meaning": "phr. 習慣於（後接名詞或 V-ing）",
+        "collocation": "get used to working from home / get used to the new system",
+        "example": "It took me a month to get used to working from home."
+      },
+      {
+        "word": "juggle",
+        "meaning": "v. 同時兼顧（多件事）",
+        "collocation": "juggle work and family / juggle several tasks",
+        "example": "Many parents juggle work and childcare every day."
+      },
+      {
+        "word": "switch off",
+        "meaning": "phr. v. 放下工作、讓腦袋休息",
+        "collocation": "switch off after work / find it hard to switch off",
+        "example": "I go for a walk after work to help me switch off."
+      },
+      {
+        "word": "touch base (with)",
+        "meaning": "phr. 簡短聯繫、確認一下進度",
+        "collocation": "touch base with the team / touch base later",
+        "example": "Let's touch base on Friday to check our progress."
+      }
+    ]
+  },
+  {
+    "day": 11,
+    "date": "2026-12-15",
+    "shortTitle": "運動習慣與上健身房",
+    "topic": "階段一：一般會話與時事（養成運動習慣、上健身房與久坐生活）",
+    "videoTitle": "Let's Learn English at the Gym!（Learn English with Bob the Canadian，約 8 分鐘，有英文字幕）",
+    "videoUrl": "https://www.youtube.com/watch?v=8vuzfcVel6I",
+    "focus": "12 個運動健身高頻字＋B1-B2 短文閱讀與 3 題小測驗（複習盲區：benefit 當動詞直接接受詞不加 for、pay off 用主動語態、feel 後接形容詞）",
+    "passage": "Every January, gyms are suddenly full. People sign up for a membership, buy new trainers, and promise themselves that this year will be different. By March, however, many of them have quietly given up. Why is it so hard to stick with exercise?\n\nOne reason is that many of us lead a sedentary lifestyle. We sit at a desk all day and then sit on the sofa all evening, so our bodies are simply not used to moving. When beginners finally start, they often choose workouts that are far too intense. The next morning, their legs are so sore that they can hardly climb the stairs, and they quickly lose interest.\n\nFitness coaches suggest a smarter approach. First, always warm up for five to ten minutes, and stretch after you finish. This lowers the risk of injury. Second, start small and increase the difficulty gradually. Twenty minutes of light cardio, such as fast walking or cycling, three times a week is a great beginning. Third, find an activity you actually enjoy. If you hate running, try dancing, swimming, or a team sport instead.\n\nFinally, remember that staying motivated is not about willpower alone. Working out with a friend, tracking your progress, or exercising at the same time every day can make a big difference. After all, the best workout is the one you will still be doing next year.",
+    "hints": "sign up for（報名、註冊）、trainers（英式：運動鞋）、lose interest（失去興趣）、injury（受傷）、willpower（意志力）、track（追蹤、記錄）",
+    "readingQ": "根據短文，為什麼很多初學者很快就放棄運動？健身教練提出了哪三個建議？",
+    "readingAns": "原因：平常久坐、身體不習慣活動；一開始就選太激烈的運動，隔天肌肉痠痛而失去興趣。建議：① 運動前暖身、運動後伸展，降低受傷風險；② 從小量開始、逐漸增加難度（例如每週三次、每次 20 分鐘輕度有氧）；③ 找自己真正喜歡的運動。",
+    "blankPrompt": "I signed up for a gym __________ last month, and this time I'm determined to __________ it instead of giving up after two weeks.",
+    "blankAnswers": [
+      "membership",
+      "stick with"
+    ],
+    "outputPrompt": "翻譯成英文：「規律運動對我的健康有益，而且長期來看一定會有回報。每次做完激烈的運動，我都覺得全身痠痛。」（注意 benefit、pay off、feel 的用法）",
+    "outputSample": "Working out regularly benefits my health, and it will definitely pay off in the long run. I always feel sore all over after an intense workout.",
+    "vocab": [
+      {
+        "word": "work out",
+        "meaning": "phr. v. 運動、健身（名詞 workout 為「一次鍛鍊」）",
+        "collocation": "work out at the gym / work out regularly / a hard workout",
+        "example": "I try to work out at least three times a week before dinner."
+      },
+      {
+        "word": "warm up",
+        "meaning": "phr. v. 暖身（名詞 warm-up）",
+        "collocation": "warm up before exercise / a five-minute warm-up",
+        "example": "Always warm up for a few minutes before you start running."
+      },
+      {
+        "word": "stretch",
+        "meaning": "v./n. 伸展、拉筋",
+        "collocation": "stretch your legs / do some stretches / stretch after a workout",
+        "example": "She stretches for ten minutes every night to relax her back."
+      },
+      {
+        "word": "sedentary",
+        "meaning": "adj. 久坐不動的",
+        "collocation": "a sedentary lifestyle / sedentary job / sedentary work",
+        "example": "Office workers with a sedentary job should get up and walk around every hour."
+      },
+      {
+        "word": "cardio",
+        "meaning": "n. 有氧運動",
+        "collocation": "do cardio / light cardio / a cardio workout",
+        "example": "I usually do 20 minutes of cardio on the treadmill before lifting weights."
+      },
+      {
+        "word": "sore",
+        "meaning": "adj. 痠痛的",
+        "collocation": "feel sore / sore muscles / a sore throat",
+        "example": "My arms still feel sore two days after my first yoga class."
+      },
+      {
+        "word": "motivated",
+        "meaning": "adj. 有動力的、積極的",
+        "collocation": "stay motivated / feel motivated / highly motivated",
+        "example": "Joining a running club helps me stay motivated when the weather is cold."
+      },
+      {
+        "word": "stick with",
+        "meaning": "phr. v. 堅持（做某事）、持續下去",
+        "collocation": "stick with a plan / stick with it / stick with a habit",
+        "example": "Learning a new skill is hard at first, but if you stick with it, it gets easier."
+      },
+      {
+        "word": "gradually",
+        "meaning": "adv. 逐漸地、慢慢地",
+        "collocation": "gradually increase / gradually improve / change gradually",
+        "example": "Gradually increase your running distance by about ten percent each week."
+      },
+      {
+        "word": "intense",
+        "meaning": "adj. 激烈的、強烈的",
+        "collocation": "an intense workout / intense pressure / intense competition",
+        "example": "The class was so intense that I was out of breath after ten minutes."
+      },
+      {
+        "word": "membership",
+        "meaning": "n. 會員資格、會籍",
+        "collocation": "a gym membership / cancel a membership / membership fee",
+        "example": "He bought a one-year gym membership but only went five times."
+      },
+      {
+        "word": "give up",
+        "meaning": "phr. v. 放棄；戒掉",
+        "collocation": "give up easily / give up on something / give up sugar",
+        "example": "Don't give up just because you missed one workout."
+      }
+    ]
+  },
+  {
+    "day": 12,
+    "date": "2026-12-16",
+    "shortTitle": "社群媒體與假新聞",
+    "topic": "階段一：一般會話與時事（社群媒體、假新聞與媒體識讀）",
+    "videoTitle": "Fake News: Fact & Fiction - Episode 1: The meaning of ‘fake news’（BBC Learning English，約 9 分鐘，有英文字幕）",
+    "videoUrl": "https://www.youtube.com/watch?v=8X5B93C6OKI",
+    "focus": "12 個媒體識讀與假新聞高頻字＋B1-B2 短文閱讀與 3 題小測驗（複習盲區：benefit 當動詞直接接受詞不加 for、pay off 用主動語態、feel 後接形容詞、泛指名詞不加 the）",
+    "passage": "Every day, millions of us scroll through our social media feeds and see dozens of news stories in just a few minutes. Some are true, but a surprising number are not. Misinformation, or false and inaccurate information, can spread faster than ever, especially when a shocking story goes viral overnight.\n\nPart of the problem is clickbait. Some websites write dramatic headlines such as \"You won't believe what scientists just found!\" because they want clicks, not because the story is accurate. Many people share a post after reading only the headline, and that is exactly how false stories mislead thousands of readers.\n\nSo how can we protect ourselves? First, be a little skeptical. If a story makes you feel very angry or very excited, stop and think before you press \"share.\" Second, check where the information comes from. A credible source, such as a well-known news organisation or an official website, is usually more trustworthy than an anonymous account. Third, remember that even real news can be biased, so compare how two or three outlets report the same event.\n\nFinally, take a minute to verify the facts. Professional fact-check websites can quickly tell you whether a viral claim is true. Being careful online takes a little extra effort, but it helps stop false stories from spreading, and it makes the internet a better place for everyone.",
+    "hints": "feed（社群動態消息）、inaccurate（不正確的）、trustworthy（值得信賴的）、anonymous（匿名的）、outlet（媒體、新聞機構）、claim（說法、聲稱）",
+    "readingQ": "根據短文，假訊息為什麼會傳得這麼快？作者提出了哪四個保護自己的方法？",
+    "readingAns": "原因：吸睛的聳動故事一夜爆紅；標題黨用誇張標題騙點擊，很多人只看標題就轉發。方法：(1) 保持懷疑，情緒很激動時先停下來再分享；(2) 確認資訊來源，可信的來源（知名新聞機構、官方網站）比匿名帳號可靠；(3) 真新聞也可能有偏見，比較兩三家媒體的報導；(4) 花一分鐘到事實查核網站查證。",
+    "blankPrompt": "Before you share a story that has __________ overnight, take a minute to __________ the facts on a fact-checking website.",
+    "blankAnswers": [
+      "gone viral",
+      "verify"
+    ],
+    "outputPrompt": "翻譯成英文：「學會辨別假訊息對每個人都有益，長期來看一定會有回報。每次看到聳動的標題，我都覺得很困惑。」（注意 benefit、pay off、feel 的用法，以及泛指的 misinformation 不加 the）",
+    "outputSample": "Learning to spot misinformation benefits everyone, and it will definitely pay off in the long run. I always feel confused when I see a shocking headline.",
+    "vocab": [
+      {
+        "word": "misinformation",
+        "meaning": "n.（不可數）錯誤資訊、假訊息",
+        "collocation": "spread misinformation / online misinformation / fight misinformation",
+        "example": "Misinformation about the new vaccine spread quickly on social media."
+      },
+      {
+        "word": "scroll through",
+        "meaning": "phr. v. 滑（手機、頁面）瀏覽",
+        "collocation": "scroll through your feed / scroll through social media / scroll through photos",
+        "example": "I often scroll through the news on my phone during my commute."
+      },
+      {
+        "word": "go viral",
+        "meaning": "phr. 爆紅、在網路上瘋傳",
+        "collocation": "a video goes viral / go viral overnight / a viral post",
+        "example": "Her funny cooking video went viral and got two million views in a day."
+      },
+      {
+        "word": "clickbait",
+        "meaning": "n.（不可數）騙點擊的標題或內容、標題黨",
+        "collocation": "clickbait headlines / fall for clickbait / pure clickbait",
+        "example": "Don't fall for clickbait; the real story is usually much less exciting."
+      },
+      {
+        "word": "headline",
+        "meaning": "n. 新聞標題；（複數）頭條新聞",
+        "collocation": "a shocking headline / read the headlines / make headlines",
+        "example": "The story made headlines all over the world last week."
+      },
+      {
+        "word": "mislead",
+        "meaning": "v. 誤導（過去式 misled；形容詞 misleading）",
+        "collocation": "mislead the public / mislead readers / a misleading title",
+        "example": "The advertisement misled customers into thinking the product was free."
+      },
+      {
+        "word": "skeptical",
+        "meaning": "adj. 懷疑的、存疑的（英式拼法 sceptical）",
+        "collocation": "be skeptical of/about / remain skeptical / a skeptical reader",
+        "example": "I'm skeptical about stories that don't name their sources."
+      },
+      {
+        "word": "credible",
+        "meaning": "adj. 可信的、可靠的",
+        "collocation": "a credible source / credible evidence / highly credible",
+        "example": "Make sure your report is based on credible sources."
+      },
+      {
+        "word": "biased",
+        "meaning": "adj. 有偏見的、偏頗的",
+        "collocation": "biased reporting / be biased against/toward / a biased opinion",
+        "example": "Some newspapers are biased toward one political party."
+      },
+      {
+        "word": "verify",
+        "meaning": "v. 查證、核實",
+        "collocation": "verify the facts / verify information / verify a claim",
+        "example": "Journalists must verify a claim before they publish it."
+      },
+      {
+        "word": "fact-check",
+        "meaning": "v./n. 事實查核",
+        "collocation": "fact-check a story / fact-check websites / a quick fact-check",
+        "example": "Before you share that post, fact-check it on a reliable website."
+      },
+      {
+        "word": "spread",
+        "meaning": "v./n. 散播、擴散（三態同形 spread）",
+        "collocation": "spread rumours / spread quickly / the spread of fake news",
+        "example": "Rumours spread quickly in a small office."
+      }
+    ]
+  },
+  {
+    "day": 13,
+    "date": "2026-12-23",
+    "shortTitle": "年末節慶與聚會",
+    "topic": "階段一：一般會話與時事（聖誕與年末節慶、朋友聚會與年度回顧）",
+    "videoTitle": "What makes Christmas magical? | Improve your listening with Real Easy English（BBC Learning English，約 8 分鐘）",
+    "videoUrl": "https://www.youtube.com/watch?v=elOvSr5FyxE",
+    "focus": "用自然英文聊節慶氣氛、聚會與年度回顧；注意 look forward to 後接名詞或 V-ing、take time off work 的搭配。",
+    "passage": "The streets of Taipei feel festive this week. Shopping malls are decorated with bright lights, and coffee shops play the same holiday songs again and again. Christmas isn't a public holiday in Taiwan, but many people still look forward to it as a chance to slow down.\n\nFor me, the best part of the season is a small get-together with my old university friends every December. It has become a tradition. We meet at a cozy restaurant, share a big meal, and exchange gifts. To keep things simple, we have one rule: no gift can cost more than 500 dollars. That way, nobody feels pressure to overspend, and the gifts are usually funnier and more creative.\n\nThis year, the dinner feels like a real reunion, because two friends are flying back from overseas. One of them had to take time off work for almost two weeks, which is not easy at her company.\n\nAfter dinner, we usually walk around the city and talk about the year. It's a good moment to reflect on what went well and what didn't. Some of us made big changes; others just tried to stay healthy and calm.\n\nBefore the holidays start, I always try to wrap up my work tasks for the year, so I can relax without checking emails. Honestly, the best gift of the season is a quiet mind.",
+    "hints": "festive（節慶的）、decorate（裝飾）、look forward to（期待）、get-together（聚會）、tradition（傳統）、cozy（舒適溫馨的）、exchange gifts（交換禮物）、overspend（超支）、reunion（團聚）、take time off（請假）、reflect on（回顧）、wrap up（收尾）",
+    "readingQ": "作者和朋友們為什麼訂下「禮物不能超過 500 元」的規定？今年的聚餐為什麼特別像一場 reunion？",
+    "readingAns": "為了讓事情簡單、沒人有超支（overspend）的壓力，禮物也因此更有趣、更有創意；今年有兩位朋友從國外飛回來，其中一位還請了將近兩週的假。",
+    "blankPrompt": "1) I'm really looking forward to __________ (see) my cousins at the family reunion.\n2) Let's __________ the meeting now so we can start the holiday early.\n3) Try not to __________ on gifts this year — a small, thoughtful present is enough.",
+    "blankAnswers": [
+      "seeing",
+      "wrap up",
+      "overspend"
+    ],
+    "outputPrompt": "翻譯（融入盲區複習）：「年末的聚會對每個人都有好處，而且花時間回顧這一年一定會有回報。」",
+    "outputSample": "An end-of-year get-together benefits everyone, and taking time to reflect on the year will definitely pay off.",
+    "vocab": [
+      {
+        "word": "festive",
+        "meaning": "adj. 節慶的、充滿過節氣氛的",
+        "collocation": "festive season / festive atmosphere / feel festive",
+        "example": "The whole office felt festive after we put up the lights."
+      },
+      {
+        "word": "decorate",
+        "meaning": "v. 裝飾、佈置",
+        "collocation": "decorate a tree / be decorated with",
+        "example": "We decorated the living room with candles and paper stars."
+      },
+      {
+        "word": "look forward to",
+        "meaning": "phr. 期待（後接名詞或 V-ing）",
+        "collocation": "look forward to the weekend / look forward to seeing you",
+        "example": "I'm really looking forward to seeing my family next week."
+      },
+      {
+        "word": "get-together",
+        "meaning": "n. （非正式的）聚會",
+        "collocation": "have a get-together / a family get-together",
+        "example": "We're having a small get-together at my place on Friday."
+      },
+      {
+        "word": "tradition",
+        "meaning": "n. 傳統、慣例",
+        "collocation": "a family tradition / it has become a tradition / keep up a tradition",
+        "example": "Eating hot pot on New Year's Eve is a tradition in my family."
+      },
+      {
+        "word": "cozy",
+        "meaning": "adj. 舒適溫馨的",
+        "collocation": "a cozy café / feel cozy / cozy and warm",
+        "example": "The café is small but cozy, so it's perfect for a long chat."
+      },
+      {
+        "word": "exchange gifts",
+        "meaning": "phr. 交換禮物",
+        "collocation": "exchange gifts with friends / a gift exchange",
+        "example": "Our team exchanges gifts at the end-of-year party."
+      },
+      {
+        "word": "overspend",
+        "meaning": "v. 花費過多、超支",
+        "collocation": "overspend on gifts / tend to overspend",
+        "example": "Many people overspend during the holidays and regret it in January."
+      },
+      {
+        "word": "reunion",
+        "meaning": "n. 團聚、重聚",
+        "collocation": "a family reunion / a class reunion / a reunion dinner",
+        "example": "Our high school reunion brought back a lot of memories."
+      },
+      {
+        "word": "take time off",
+        "meaning": "phr. 請假、休假",
+        "collocation": "take time off work / take a week off",
+        "example": "I'm going to take some time off after this project ends."
+      },
+      {
+        "word": "reflect on",
+        "meaning": "phr. 回顧、反思",
+        "collocation": "reflect on the past year / reflect on your mistakes",
+        "example": "At the end of the year, I like to reflect on what I've learned."
+      },
+      {
+        "word": "wrap up",
+        "meaning": "phr. 收尾、結束（工作、會議）",
+        "collocation": "wrap up a project / wrap up the meeting / wrap things up",
+        "example": "Let's wrap up the meeting so everyone can go home early."
+      }
+    ]
+  }
 ]

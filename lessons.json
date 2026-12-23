@@ -375,5 +375,100 @@
         "example": "Let's wrap up the meeting so everyone can go home early."
       }
     ]
+  },
+  {
+    "day": 14,
+    "date": "2026-12-24",
+    "shortTitle": "新年新希望與目標設定",
+    "topic": "階段一：一般會話與時事（新年新希望、目標設定與持之以恆）",
+    "videoTitle": "New Year's Eve and New Year's resolutions – Intermediate B1/B2 English Listening Practice（Elephant English Podcasts，約 11 分鐘）",
+    "videoUrl": "https://www.youtube.com/watch?v=XdobJvlK9r0",
+    "focus": "學會談論新年目標：設定實際可達成的目標、拆解步驟、抵抗誘惑與自我督促；複習 pay off 主動語態與 continuous 拼字。",
+    "passage": "Every year, as the countdown to midnight begins on New Year's Eve, millions of people promise themselves a fresh start. They make a New Year's resolution: exercise more, save money, or finally learn a language. Yet studies suggest that most people drop their resolutions by February. Why is it so hard to turn over a new leaf?\n\nOne common reason is that the goals are too big and too vague. \"Get healthy\" sounds great, but it is not a plan. Experts recommend choosing a realistic goal and making it specific. Instead of \"read more,\" try \"read ten pages before bed.\" A goal like this feels achievable, so you are more likely to commit to it.\n\nAnother useful trick is to break down a large goal into small steps. If you want to run a ten-kilometer race in June, your first milestone might be running for fifteen minutes without stopping. Each small success gives you energy for the next one.\n\nOf course, willpower alone is rarely enough. After a long day at work, the temptation to skip practice and watch videos is strong. That is why many people tell a friend about their plan or write down their results every week. When someone else is watching, it is easier to hold yourself accountable.\n\nFinally, be kind to yourself. Missing one day does not mean you have failed. Continuous effort, even when it is imperfect, will definitely pay off. This year, choose one small change and see how far it takes you.",
+    "hints": "vague（模糊的）、specific（具體的）、skip（略過）、imperfect（不完美的）、effort（努力）",
+    "readingQ": "根據短文，為什麼大多數人的新年新希望到二月就放棄了？作者提出哪些讓目標更容易持續的方法？（請用英文回答 2–3 句）",
+    "readingAns": "Most goals are too big and too vague. The writer suggests choosing a realistic, specific goal, breaking it down into small steps with milestones, and telling a friend or writing down results to hold yourself accountable.",
+    "blankPrompt": "It takes a lot of __________ to resist the __________ to check your phone, so try to __________ a big goal into small steps.",
+    "blankAnswers": [
+      "willpower",
+      "temptation",
+      "break down"
+    ],
+    "outputPrompt": "請翻譯：「我今年的新年新希望是每天練習英文二十分鐘。只要目標實際，持續的學習一定會有回報。」（提示：pay off 用主動語態；注意 continuous、learning 的拼字）",
+    "outputSample": "My New Year's resolution this year is to practice English for twenty minutes every day. As long as the goal is realistic, continuous learning will definitely pay off.",
+    "vocab": [
+      {
+        "word": "resolution",
+        "meaning": "n. 決心；新年新希望",
+        "collocation": "make / keep / break a New Year's resolution",
+        "example": "My New Year's resolution is to read one book a month."
+      },
+      {
+        "word": "fresh start",
+        "meaning": "n. 全新的開始",
+        "collocation": "make a fresh start / a fresh start in life",
+        "example": "Moving to a new city gave her a fresh start."
+      },
+      {
+        "word": "countdown",
+        "meaning": "n. 倒數計時",
+        "collocation": "the countdown to midnight / the countdown begins",
+        "example": "We watched the countdown to midnight on TV."
+      },
+      {
+        "word": "realistic",
+        "meaning": "adj. 實際的；切合實際的",
+        "collocation": "a realistic goal / be realistic about",
+        "example": "Be realistic about how much time you have each day."
+      },
+      {
+        "word": "achievable",
+        "meaning": "adj. 可達成的",
+        "collocation": "an achievable goal / easily achievable",
+        "example": "Saving 10% of your salary is an achievable target."
+      },
+      {
+        "word": "commit to",
+        "meaning": "phr. 承諾投入；下定決心做",
+        "collocation": "commit to a plan / commit to doing something",
+        "example": "She committed to practicing English for twenty minutes a day."
+      },
+      {
+        "word": "break down",
+        "meaning": "phr. 把…拆解成小部分",
+        "collocation": "break a goal down into small steps",
+        "example": "Break the project down into smaller tasks."
+      },
+      {
+        "word": "milestone",
+        "meaning": "n. 里程碑；重要階段",
+        "collocation": "reach / hit a milestone",
+        "example": "Finishing my first 5K run was an important milestone."
+      },
+      {
+        "word": "willpower",
+        "meaning": "n. 意志力",
+        "collocation": "have the willpower to / rely on willpower alone",
+        "example": "It takes a lot of willpower to stop eating sweets."
+      },
+      {
+        "word": "temptation",
+        "meaning": "n. 誘惑",
+        "collocation": "resist the temptation to / give in to temptation",
+        "example": "I resisted the temptation to check my phone."
+      },
+      {
+        "word": "hold oneself accountable",
+        "meaning": "phr. 對自己負責；自我督促",
+        "collocation": "hold yourself accountable for your results",
+        "example": "Writing down my progress helps me hold myself accountable."
+      },
+      {
+        "word": "turn over a new leaf",
+        "meaning": "idiom. 改過自新；重新開始",
+        "collocation": "decide to turn over a new leaf",
+        "example": "After the holidays, he turned over a new leaf and started cooking at home."
+      }
+    ]
   }
 ]

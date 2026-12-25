@@ -470,5 +470,105 @@
         "example": "After the holidays, he turned over a new leaf and started cooking at home."
       }
     ]
+  },
+  {
+    "day": 15,
+    "date": "2026-12-26",
+    "shortTitle": "追劇與串流平台",
+    "topic": "階段一：一般會話與時事（追劇、串流平台與影視娛樂習慣）",
+    "videoTitle": "How to Talk About Movies & TV in English | Natural Conversation Practice (B1–B2)（Daily Duo English，約 13 分鐘）",
+    "videoUrl": "https://www.youtube.com/watch?v=4woEezmkA4o",
+    "focus": "學會談論追劇與串流平台：描述劇情與觀看習慣，並用 recommend、be hooked on、in moderation 表達喜好與節制；複習 feel＋形容詞與 benefit 直接接受詞。",
+    "passage": "Last weekend, I planned to watch just one episode of a new crime drama before bed. Six hours later, I was still on the sofa. Like millions of people, I had started to binge-watch without even noticing.\n\nStreaming services have completely changed how we enjoy entertainment. For a monthly subscription, we can watch thousands of films and series anytime, anywhere. Whatever genre you prefer — comedy, thriller, or documentary — there is always something new to discover. Friends often recommend shows to me, and some of them really live up to the hype.\n\nBut why is it so hard to stop? Writers know exactly how to keep us watching. Almost every episode ends with a cliffhanger, so we feel we must find out what happens next. A clever plot twist can make a story even more addictive. Before long, we are hooked on the show, and the next episode starts automatically.\n\nOf course, there are downsides. Staying on the sofa for hours is bad for our health, and watching late at night affects our sleep. There is also the danger of spoilers: if you don't finish a popular series quickly, someone online will tell you the ending.\n\nI still love a good series, but now I try to enjoy it in moderation. I choose two episodes, set a timer, and turn off the TV when it rings. Good stories are worth waiting for, and tomorrow there will be another evening.",
+    "hints": "crime drama（犯罪劇）、documentary（紀錄片）、automatically（自動地）、downside（缺點）、timer（計時器）",
+    "readingQ": "根據短文，為什麼我們很難停下來不看下一集？作者提到哪兩個缺點，後來他怎麼調整自己的習慣？",
+    "readingAns": "幾乎每一集都以 cliffhanger 結尾、plot twist 讓故事更 addictive，加上下一集會自動播放，所以我們很容易 be hooked on the show。缺點：久坐不利健康、深夜看劇影響睡眠（另外還有被 spoilers 爆雷的風險）。作者現在 in moderation：只選兩集、設計時器，鈴響就關電視。",
+    "blankPrompt": "I pay for a monthly __________ to a streaming service, but I try to watch TV in __________.",
+    "blankAnswers": [
+      "subscription",
+      "moderation"
+    ],
+    "outputPrompt": "請翻譯成英文：「我迷上了這部影集，但連續看好幾個小時讓我覺得很累。適度地看電視才對我的健康有益。」（提示：be hooked on；feel 後面接形容詞；benefit 當動詞直接接受詞，不加 for）",
+    "outputSample": "I am hooked on this series, but watching it for hours makes me feel exhausted. Watching TV in moderation will benefit my health.",
+    "vocab": [
+      {
+        "word": "binge-watch",
+        "meaning": "v. 追劇、一口氣連看好幾集",
+        "collocation": "binge-watch a series / binge-watch all weekend",
+        "example": "We binge-watched the whole season in two days."
+      },
+      {
+        "word": "streaming service",
+        "meaning": "n. 串流平台、串流服務",
+        "collocation": "sign up for a streaming service",
+        "example": "Most of my friends pay for at least one streaming service."
+      },
+      {
+        "word": "subscription",
+        "meaning": "n. 訂閱（費用）",
+        "collocation": "a monthly subscription / cancel a subscription",
+        "example": "I cancelled my subscription because I rarely used it."
+      },
+      {
+        "word": "episode",
+        "meaning": "n.（影集的）一集",
+        "collocation": "the first episode / the final episode",
+        "example": "The last episode of the series made everyone cry."
+      },
+      {
+        "word": "genre",
+        "meaning": "n.（電影、音樂、書籍的）類型",
+        "collocation": "a film genre / my favourite genre",
+        "example": "Science fiction is my favourite genre."
+      },
+      {
+        "word": "recommend",
+        "meaning": "v. 推薦、建議",
+        "collocation": "recommend a show to someone / highly recommend",
+        "example": "Can you recommend a good series for the weekend?"
+      },
+      {
+        "word": "live up to the hype",
+        "meaning": "phr. 名符其實、不負大家的期待",
+        "collocation": "really live up to the hype / fail to live up to the hype",
+        "example": "The film was popular, but it didn't live up to the hype."
+      },
+      {
+        "word": "cliffhanger",
+        "meaning": "n. 懸念、吊人胃口的結尾",
+        "collocation": "end on a cliffhanger",
+        "example": "The season ended on a cliffhanger, so I can't wait for the next one."
+      },
+      {
+        "word": "plot twist",
+        "meaning": "n. 劇情大逆轉",
+        "collocation": "an unexpected plot twist",
+        "example": "Nobody saw that plot twist coming."
+      },
+      {
+        "word": "addictive",
+        "meaning": "adj. 令人上癮的",
+        "collocation": "highly addictive / an addictive show",
+        "example": "Short videos can be highly addictive."
+      },
+      {
+        "word": "be hooked on",
+        "meaning": "phr. 迷上、對…上癮",
+        "collocation": "get hooked on a series",
+        "example": "I got hooked on this drama after the first episode."
+      },
+      {
+        "word": "spoiler",
+        "meaning": "n. 劇透、爆雷",
+        "collocation": "no spoilers / a spoiler alert",
+        "example": "Please, no spoilers! I haven't finished the series yet."
+      },
+      {
+        "word": "in moderation",
+        "meaning": "phr. 適度地、有節制地",
+        "collocation": "enjoy something in moderation",
+        "example": "Watching TV is fine as long as you do it in moderation."
+      }
+    ]
   }
 ]

@@ -570,5 +570,99 @@
         "example": "Watching TV is fine as long as you do it in moderation."
       }
     ]
+  },
+  {
+    "day": 16,
+    "date": "2026-12-27",
+    "shortTitle": "網購與年終折扣",
+    "topic": "階段一：一般會話與時事（網路購物、年終折扣與聰明消費）",
+    "videoTitle": "Is Online Shopping Better Than Real Shops? | English Listening Practice (B1–B2) | Debate Podcast（Everyday English Audio，約 10 分鐘）",
+    "videoUrl": "https://www.youtube.com/watch?v=VgzAPFrJjqA",
+    "focus": "網購流程用語（比價、看評價、結帳、退貨退款）；複習 pay off 用主動語態、benefit 當動詞直接接受詞",
+    "passage": "The last week of December is the busiest time of the year for online stores. Almost everything seems to be on sale, and it is easy to believe that every offer is a real bargain. Last night, I spent an hour on my phone looking for a new pair of wireless headphones.\n\nFirst, I decided to compare prices on three different websites. The cheapest pair looked great in the photos, but one customer review said the sound was terrible and called it a complete rip-off. I was glad I had read it before I chose to add anything to my cart.\n\nIn the end, I picked a slightly more expensive pair from a store I trust. A friend had sent me a discount code, so I saved fifteen percent at checkout. However, there was a small surprise: a delivery fee that I had not noticed earlier. The black model was also out of stock, so I had to choose the white one instead.\n\nBefore paying, I checked the return policy carefully. If the headphones do not fit well, I can send them back within fourteen days and get a full refund. That made me feel much more comfortable about buying something I could not try on first.\n\nOnline shopping saves time, and it can save money too. Still, I have learned that a low price does not always mean good value. Slowing down and checking the small details will pay off, because careful shoppers rarely regret what they buy.",
+    "hints": "bargain（划算的東西、便宜貨）、on sale（特價中、打折中）、compare prices（比價）、customer review（顧客評價）、rip-off（敲竹槓、不值這個價的東西）、add to cart（加入購物車）、discount code（折扣碼）、checkout（結帳（頁面）、結帳處）、delivery fee（運費、外送費）、out of stock（缺貨、賣完了）、return policy（退貨規定）、refund（退款）",
+    "readingQ": "作者為什麼沒有買最便宜的那副耳機？結帳時遇到哪兩個小意外？",
+    "readingAns": "因為有一則顧客評價說音質很差、根本是敲竹槓（a complete rip-off）。兩個意外：多了一筆之前沒注意到的運費（delivery fee）；黑色款缺貨（out of stock），只好改選白色。",
+    "blankPrompt": "The jacket was __________ last week, so I got it for half price. It was a real __________.",
+    "blankAnswers": [
+      "on sale",
+      "bargain"
+    ],
+    "outputPrompt": "翻譯：「買東西前先比價一定會有回報，也對你的荷包有好處。」（提示：pay off 用主動語態；benefit 當動詞直接接受詞）",
+    "outputSample": "Comparing prices before you buy will definitely pay off, and it will also benefit your wallet.",
+    "vocab": [
+      {
+        "word": "bargain",
+        "meaning": "n. 划算的東西、便宜貨",
+        "collocation": "a real bargain / bargain price",
+        "example": "I got this coat for half price. It was a real bargain."
+      },
+      {
+        "word": "on sale",
+        "meaning": "phr. 特價中、打折中",
+        "collocation": "be on sale / go on sale",
+        "example": "Winter jackets are on sale at the end of December."
+      },
+      {
+        "word": "compare prices",
+        "meaning": "phr. 比價",
+        "collocation": "compare prices online / before buying",
+        "example": "I always compare prices before I buy anything expensive."
+      },
+      {
+        "word": "customer review",
+        "meaning": "n. 顧客評價",
+        "collocation": "read customer reviews / a negative customer review",
+        "example": "Read a few customer reviews before you decide."
+      },
+      {
+        "word": "rip-off",
+        "meaning": "n. 敲竹槓、不值這個價的東西",
+        "collocation": "a complete rip-off / what a rip-off",
+        "example": "Ten dollars for a bottle of water is a rip-off."
+      },
+      {
+        "word": "add to cart",
+        "meaning": "phr. 加入購物車",
+        "collocation": "add an item to your cart",
+        "example": "I added the shoes to my cart but didn't buy them."
+      },
+      {
+        "word": "discount code",
+        "meaning": "n. 折扣碼",
+        "collocation": "enter / use a discount code",
+        "example": "Enter the discount code to get ten percent off."
+      },
+      {
+        "word": "checkout",
+        "meaning": "n. 結帳（頁面）、結帳處",
+        "collocation": "at checkout / go to checkout",
+        "example": "You can choose your payment method at checkout."
+      },
+      {
+        "word": "delivery fee",
+        "meaning": "n. 運費、外送費",
+        "collocation": "pay / charge a delivery fee",
+        "example": "The store charges a small delivery fee for orders under $30."
+      },
+      {
+        "word": "out of stock",
+        "meaning": "phr. 缺貨、賣完了",
+        "collocation": "be out of stock / temporarily out of stock",
+        "example": "The size I wanted was out of stock."
+      },
+      {
+        "word": "return policy",
+        "meaning": "n. 退貨規定",
+        "collocation": "check the return policy / a 14-day return policy",
+        "example": "The store has a 30-day return policy."
+      },
+      {
+        "word": "refund",
+        "meaning": "n./v. 退款",
+        "collocation": "get a full refund / ask for a refund",
+        "example": "If the product arrives damaged, you can ask for a refund."
+      }
+    ]
   }
 ]

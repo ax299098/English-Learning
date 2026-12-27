@@ -664,5 +664,105 @@
         "example": "If the product arrives damaged, you can ask for a refund."
       }
     ]
+  },
+  {
+    "day": 17,
+    "date": "2026-12-28",
+    "shortTitle": "租屋與找房子",
+    "topic": "階段一：一般會話與時事（租屋、看房與簽約）",
+    "videoTitle": "English Listening Practice || Renting an Apartment Conversation || Learn English with Podcast（PodLingo English，約 9 分鐘）",
+    "videoUrl": "https://www.youtube.com/watch?v=PwDiuoO6Hx0",
+    "focus": "租屋情境單字（房東、房客、租約、押金、水電費）＋看房時的提問；複習 benefit 當動詞直接接受詞、泛指名詞不加 the。",
+    "passage": "Finding a place to rent in a big city can feel like a full-time job. Last month, my friend Mia decided to leave her tiny studio and look for something more spacious. Her old lease was about to end, and her landlord planned to raise the rent again, so she started searching online every evening.\n\nAt first, she only looked at apartments in her favorite neighborhood, but everything there was far beyond her budget. Then she found a bright, fully furnished two-bedroom flat within walking distance of a subway station. The rent was reasonable, but only if she shared it with a roommate. Luckily, a colleague of hers was also looking for a new home.\n\nBefore making a decision, they booked a viewing and asked plenty of questions. Were utilities such as water, electricity and internet included in the rent? Who would pay for maintenance if the air conditioner broke down? The landlord explained that each tenant had to pay a two-month deposit, which would be returned at the end of the stay if nothing was damaged.\n\nA week later, they signed the contract and were ready to move in. Mia says sharing a home will benefit her savings, and living closer to work gives her an extra hour every day. Her advice is simple: never rush, read every line carefully, and take photos of the apartment on the first day.",
+    "hints": "studio（套房）、raise the rent（漲房租）、beyond one's budget（超出預算）、reasonable（合理的）、break down（故障）、contract（合約）",
+    "readingQ": "Mia 和同事在看房時問了房東哪兩個問題？押金在什麼條件下會退還？（請用英文回答）",
+    "readingAns": "They asked whether utilities (water, electricity and internet) were included in the rent, and who would pay for maintenance if the air conditioner broke down. The two-month deposit is returned at the end of the stay if nothing is damaged.",
+    "blankPrompt": "Each __________ has to pay a two-month __________ before they can move in.",
+    "blankAnswers": [
+      "tenant",
+      "deposit"
+    ],
+    "outputPrompt": "翻譯：「住得離公司近會對我的健康有益，因為我每天可以多睡一小時。」（提示：benefit 當動詞，後面直接接受詞）",
+    "outputSample": "Living closer to the office will benefit my health because I can sleep an extra hour every day.",
+    "vocab": [
+      {
+        "word": "landlord",
+        "meaning": "n. 房東",
+        "collocation": "contact the landlord / a strict landlord",
+        "example": "My landlord fixed the broken heater within a day."
+      },
+      {
+        "word": "tenant",
+        "meaning": "n. 房客；承租人",
+        "collocation": "a new tenant / tenant's rights",
+        "example": "The previous tenant left the apartment very clean."
+      },
+      {
+        "word": "lease",
+        "meaning": "n. 租約",
+        "collocation": "sign a lease / a one-year lease",
+        "example": "We signed a one-year lease for the apartment."
+      },
+      {
+        "word": "deposit",
+        "meaning": "n. 押金；訂金",
+        "collocation": "pay a deposit / get the deposit back",
+        "example": "You will get your deposit back if nothing is damaged."
+      },
+      {
+        "word": "utilities",
+        "meaning": "n. 水電瓦斯等公用事業費用",
+        "collocation": "utilities included / pay the utilities",
+        "example": "The rent is higher, but utilities are included."
+      },
+      {
+        "word": "furnished",
+        "meaning": "adj. 附家具的",
+        "collocation": "fully furnished / a furnished apartment",
+        "example": "A furnished apartment is convenient if you move often."
+      },
+      {
+        "word": "spacious",
+        "meaning": "adj. 寬敞的",
+        "collocation": "a spacious living room / bright and spacious",
+        "example": "The kitchen is small, but the bedroom is quite spacious."
+      },
+      {
+        "word": "neighborhood",
+        "meaning": "n. 街區；住家附近一帶",
+        "collocation": "a quiet neighborhood / a safe neighborhood",
+        "example": "I want to live in a quiet neighborhood with a park nearby."
+      },
+      {
+        "word": "roommate",
+        "meaning": "n. 室友",
+        "collocation": "look for a roommate / get along with a roommate",
+        "example": "My roommate and I take turns cleaning the bathroom."
+      },
+      {
+        "word": "within walking distance",
+        "meaning": "phr. 走路就能到的距離",
+        "collocation": "within walking distance of the station",
+        "example": "The supermarket is within walking distance of my home."
+      },
+      {
+        "word": "viewing",
+        "meaning": "n. 看房；參觀",
+        "collocation": "book a viewing / arrange a viewing",
+        "example": "I booked a viewing for Saturday morning."
+      },
+      {
+        "word": "maintenance",
+        "meaning": "n. 維修；保養",
+        "collocation": "maintenance costs / regular maintenance",
+        "example": "The landlord is responsible for the maintenance of the building."
+      },
+      {
+        "word": "move in",
+        "meaning": "phr. v. 搬進去",
+        "collocation": "move in next week / move in with a friend",
+        "example": "We can move in as soon as we sign the contract."
+      }
+    ]
   }
 ]

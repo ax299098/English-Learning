@@ -764,5 +764,105 @@
         "example": "We can move in as soon as we sign the contract."
       }
     ]
+  },
+  {
+    "day": 18,
+    "date": "2026-12-31",
+    "shortTitle": "感冒季節與看醫生",
+    "topic": "階段一：一般會話與時事（感冒流感季節、看醫生與上藥局）",
+    "videoTitle": "English at the Doctor & Pharmacy | Health Problems & Symptoms |Real life English Podcast for A2-B2（Make English Easy - Podcast & Real English，約 9 分鐘）",
+    "videoUrl": "https://www.youtube.com/watch?v=KAsa1FKYcO0",
+    "focus": "學會描述身體不舒服、預約看診與在藥局領藥的實用說法；複習 put off（拖延）與 will definitely 的主動語態用法，以及泛指名詞（health）不加 the。",
+    "passage": "Last Monday, I woke up feeling under the weather. At first, I thought I was just tired, but by noon I had a fever and a runny nose. It was clear that I had come down with the flu that was going around my office.\n\nI didn't want to put off getting help, so I called the clinic to make an appointment. The doctor asked me to describe every symptom, checked my throat, and told me the flu was contagious, so I should stay home for a few days. She gave me a prescription and reminded me to stay hydrated and get plenty of rest.\n\nOn the way home, I stopped at a pharmacy to pick up my medicine. The pharmacist explained that one possible side effect was feeling sleepy, so I shouldn't drive after taking it. She also said that over-the-counter medicine can ease a mild cold, but it is better to see a doctor when a fever lasts more than three days.\n\nIt took me almost a week to recover from the flu. The experience taught me a simple lesson: health should come first. Taking a few days off will not hurt your career, but ignoring your body will definitely cost you more in the long run. Now I wash my hands more often, and I never go to work when I am sick.",
+    "hints": "under the weather（身體不太舒服）、come down with（染上（感冒等小病））、symptom（症狀）、fever（發燒）、runny nose（流鼻水）、contagious（有傳染性的）、make an appointment（預約（看診））、prescription（處方箋；處方藥）、pharmacy（藥局）、over-the-counter（不需處方箋的；成藥的）、side effect（副作用）、recover from（從…康復）、stay hydrated（補充水分；保持水分充足）",
+    "readingQ": "醫生為什麼要作者在家休息幾天？藥師又提醒了作者哪一件事？",
+    "readingAns": "因為流感有傳染性（contagious），所以要待在家休息；藥師提醒這個藥可能的副作用（side effect）是想睡，吃藥後不要開車。（另外也提到成藥可以緩解輕微感冒，但發燒超過三天最好去看醫生。）",
+    "blankPrompt": "I think I'm __________ a cold, so I'm going to __________ with my doctor this afternoon.",
+    "blankAnswers": [
+      "coming down with",
+      "make an appointment"
+    ],
+    "outputPrompt": "請翻譯成英文：「不要拖延看醫生；充足的休息一定會幫助你從流感中康復。」（提示：put off + V-ing、will definitely、recover from）",
+    "outputSample": "Don't put off seeing a doctor; getting enough rest will definitely help you recover from the flu.",
+    "vocab": [
+      {
+        "word": "under the weather",
+        "meaning": "phr. 身體不太舒服",
+        "collocation": "feel under the weather / a bit under the weather",
+        "example": "I'm feeling a bit under the weather, so I'll stay in tonight."
+      },
+      {
+        "word": "come down with",
+        "meaning": "phr. v. 染上（感冒等小病）",
+        "collocation": "come down with a cold / come down with the flu",
+        "example": "Half of my team came down with the flu last week."
+      },
+      {
+        "word": "symptom",
+        "meaning": "n. 症狀",
+        "collocation": "common symptoms / describe your symptoms",
+        "example": "A cough and a headache are common symptoms of a cold."
+      },
+      {
+        "word": "fever",
+        "meaning": "n. 發燒",
+        "collocation": "have a fever / a high fever",
+        "example": "She stayed home because she had a high fever."
+      },
+      {
+        "word": "runny nose",
+        "meaning": "n. 流鼻水",
+        "collocation": "have a runny nose / a runny nose and a cough",
+        "example": "I've had a runny nose since this morning."
+      },
+      {
+        "word": "contagious",
+        "meaning": "adj. 有傳染性的",
+        "collocation": "highly contagious / a contagious disease",
+        "example": "The flu is highly contagious, so please wear a mask."
+      },
+      {
+        "word": "make an appointment",
+        "meaning": "phr. 預約（看診）",
+        "collocation": "make an appointment with a doctor / make an appointment for Friday",
+        "example": "I need to make an appointment with my dentist."
+      },
+      {
+        "word": "prescription",
+        "meaning": "n. 處方箋；處方藥",
+        "collocation": "write a prescription / fill a prescription",
+        "example": "The doctor wrote me a prescription for the cough."
+      },
+      {
+        "word": "pharmacy",
+        "meaning": "n. 藥局",
+        "collocation": "go to the pharmacy / a 24-hour pharmacy",
+        "example": "Is there a pharmacy near the station?"
+      },
+      {
+        "word": "over-the-counter",
+        "meaning": "adj. 不需處方箋的；成藥的",
+        "collocation": "over-the-counter medicine / over-the-counter painkillers",
+        "example": "You can buy over-the-counter medicine for a mild headache."
+      },
+      {
+        "word": "side effect",
+        "meaning": "n. 副作用",
+        "collocation": "a common side effect / cause side effects",
+        "example": "Feeling sleepy is a common side effect of this medicine."
+      },
+      {
+        "word": "recover from",
+        "meaning": "phr. v. 從…康復",
+        "collocation": "recover from the flu / fully recover from an illness",
+        "example": "It took him two weeks to recover from the surgery."
+      },
+      {
+        "word": "stay hydrated",
+        "meaning": "phr. 補充水分；保持水分充足",
+        "collocation": "stay hydrated during exercise / remember to stay hydrated",
+        "example": "Drink plenty of water to stay hydrated when you are sick."
+      }
+    ]
   }
 ]

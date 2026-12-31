@@ -864,5 +864,99 @@
         "example": "Drink plenty of water to stay hydrated when you are sick."
       }
     ]
+  },
+  {
+    "day": 19,
+    "date": "2027-01-01",
+    "shortTitle": "天氣變化與寒流",
+    "topic": "階段一：一般會話與時事（聊天氣、寒流來襲與濕冷的冬天）",
+    "videoTitle": "Talk About the Weather in English | Podcast B1-B2（English With Emma and David · Podcast，約 12 分鐘）",
+    "videoUrl": "https://www.youtube.com/watch?v=i0CRkz0_lcg",
+    "focus": "學會描述天氣變化（冷、雨、濕）的常用說法，並用天氣當話題開啟閒聊；複習 benefit 當動詞直接接受詞、pay off 用主動語態、routine 當名詞。",
+    "passage": "In Taiwan, winter weather can be surprisingly unpredictable. Last week it was sunny and almost warm, so I went out in a light jacket. Then a cold front arrived overnight, and by morning it was freezing by local standards. I had not checked the weather forecast, which was my first mistake.\n\nOn Monday, it started to drizzle while I was walking to the station. I thought it would stop soon, but ten minutes later it began to pour down. I got caught in the rain without an umbrella and arrived at the office completely wet. The air was so damp that my clothes stayed wet all morning, and I felt chilly at my desk for hours.\n\nPeople often say that Taiwan is not really cold, but the cold here feels different. Because the air is humid, the wind seems to go straight through your coat. Most homes have no heating, so we bundle up indoors, drink hot tea, and wait for the sky to clear up.\n\nNow I have a new routine: I check the forecast every evening and keep a small umbrella in my bag. This simple habit benefits me more than I expected. I waste less time, I stay dry, and I always have something to talk about. After all, complaining about the weather is the easiest way to start a conversation with anyone. Even on the coldest days, a little preparation really pays off.",
+    "hints": "by local standards（以當地標準來說）、overnight（一夜之間）、heating（暖氣）、go straight through（直接穿透）、complain about（抱怨）、preparation（準備）",
+    "readingQ": "作者說臺灣的冷「感覺不一樣」，原因是什麼？他後來養成了哪個新習慣？",
+    "readingAns": "因為空氣潮濕（humid），風好像會直接穿透外套，而且多數住家沒有暖氣，只能在室內穿暖一點。他的新習慣是每天晚上查看天氣預報，並在包包裡放一把小雨傘。",
+    "blankPrompt": "Don't forget to __________ before you go out. The __________ says it will be freezing tonight.",
+    "blankAnswers": [
+      "bundle up",
+      "weather forecast"
+    ],
+    "outputPrompt": "請翻譯成英文（benefit 當動詞、pay off 用主動語態）：「每天查看天氣預報對我很有幫助，這個小習慣一定會有回報。」",
+    "outputSample": "Checking the weather forecast every day benefits me, and this small habit will definitely pay off.",
+    "vocab": [
+      {
+        "word": "weather forecast",
+        "meaning": "n. 天氣預報",
+        "collocation": "check the weather forecast",
+        "example": "I always check the weather forecast before planning a weekend trip."
+      },
+      {
+        "word": "unpredictable",
+        "meaning": "adj. 難以預測的、多變的",
+        "collocation": "unpredictable weather",
+        "example": "Spring weather here is so unpredictable that I carry a jacket everywhere."
+      },
+      {
+        "word": "cold front",
+        "meaning": "n. 冷鋒、寒流",
+        "collocation": "a cold front arrives / moves in",
+        "example": "A strong cold front is moving in, so temperatures will fall tonight."
+      },
+      {
+        "word": "freezing",
+        "meaning": "adj. 極冷的、冷得要命的",
+        "collocation": "freezing cold / It's freezing outside",
+        "example": "It's freezing outside, so don't forget your gloves."
+      },
+      {
+        "word": "chilly",
+        "meaning": "adj. 涼颼颼的、微冷的",
+        "collocation": "feel chilly / a chilly morning",
+        "example": "It gets chilly in the evening, so bring a sweater."
+      },
+      {
+        "word": "drizzle",
+        "meaning": "v./n. 下毛毛雨；毛毛雨",
+        "collocation": "start to drizzle / a light drizzle",
+        "example": "It was only drizzling, so we decided to keep walking."
+      },
+      {
+        "word": "pour down",
+        "meaning": "phr. v. 下傾盆大雨",
+        "collocation": "the rain pours down / It's pouring",
+        "example": "The rain poured down all afternoon and the streets were flooded."
+      },
+      {
+        "word": "get caught in the rain",
+        "meaning": "phr. 被雨淋到、遇上下雨",
+        "collocation": "get caught in the rain / in a storm",
+        "example": "We got caught in the rain on the way home and were completely wet."
+      },
+      {
+        "word": "damp",
+        "meaning": "adj. 潮濕的、濕濕的（多指濕冷）",
+        "collocation": "damp air / damp clothes",
+        "example": "The room feels cold and damp in winter."
+      },
+      {
+        "word": "humid",
+        "meaning": "adj. 潮濕的、濕度高的（多指空氣）",
+        "collocation": "hot and humid / humid air",
+        "example": "Summers in Taipei are hot and humid."
+      },
+      {
+        "word": "bundle up",
+        "meaning": "phr. v. 穿得暖和、把自己包緊",
+        "collocation": "bundle up in a coat / bundle up warm",
+        "example": "Bundle up before you go out; the wind is really strong today."
+      },
+      {
+        "word": "clear up",
+        "meaning": "phr. v.（天氣）放晴",
+        "collocation": "the sky / weather clears up",
+        "example": "I hope it clears up by the afternoon so we can go hiking."
+      }
+    ]
   }
 ]

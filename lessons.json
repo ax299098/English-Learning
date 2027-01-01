@@ -958,5 +958,99 @@
         "example": "I hope it clears up by the afternoon so we can go hiking."
       }
     ]
+  },
+  {
+    "day": 20,
+    "date": "2027-01-02",
+    "shortTitle": "開會與表達意見",
+    "topic": "階段二：職場商務溝通（開會、表達意見與會後追蹤）",
+    "videoTitle": "Meetings: Office English episode 2（BBC Learning English，約 10 分鐘，有英文字幕）",
+    "videoUrl": "https://www.youtube.com/watch?v=m2UD0-IC7iY",
+    "focus": "進入職場英文階段：學會開會前、開會中、開會後的常用說法（議程、插話、釐清、待辦與追蹤），並複習 benefit 當動詞直接接受詞、泛指名詞不加 the。",
+    "passage": "Most office workers attend several meetings a week, and many of them wonder whether all that time is well spent. A good meeting can solve a problem in thirty minutes. A bad one can waste an entire afternoon.\n\nThe difference usually starts before anyone enters the room. A clear agenda tells people what will be discussed and how long each item should take. Without one, it is easy to go off topic, and the meeting will almost certainly run over. If you are leading the discussion, get to the point quickly and give everyone a chance to speak.\n\nSpeaking up in a meeting can feel difficult, especially in a second language. If you want to bring up a new idea, simply say, \"Could I add something here?\" If you need to interrupt, do it politely: \"Sorry to interrupt, but I have a quick question.\" And when something is unclear, ask the speaker to clarify. It is much better to ask than to leave the room confused.\n\nThe last five minutes matter most. Before people leave, make sure everyone is on the same page about what was decided. Write down each action point, including who is responsible and the deadline. Then follow up on these tasks by email a few days later.\n\nMeetings will never be everyone's favorite part of the job. However, when they are short, focused, and well organized, they benefit the whole team and help projects move forward.",
+    "hints": "well spent（花得值得）、item（議程項目）、speak up（開口發言）、responsible（負責的）、move forward（往前推進）",
+    "readingQ": "根據短文，會議最後五分鐘應該做哪些事？為什麼作者說沒有議程的會議容易出問題？",
+    "readingAns": "最後五分鐘要確認大家對決定事項有共識（on the same page），寫下每個待辦事項（action point）、負責人與期限（deadline），幾天後再用 email 追蹤（follow up）。沒有議程時，討論容易離題（go off topic），會議幾乎一定會超時（run over）。",
+    "blankPrompt": "We didn't have a clear __________ for the meeting, so people kept going off topic and it __________ by forty minutes.",
+    "blankAnswers": [
+      "agenda",
+      "ran over"
+    ],
+    "outputPrompt": "請翻譯成英文：「簡短的會議對整個團隊有益，所以我想在下次會議提出這個想法。」（提示：benefit 當動詞直接接受詞，不加 for；泛指的 short meetings 不加 the）",
+    "outputSample": "Short meetings benefit the whole team, so I'd like to bring up this idea at the next meeting.",
+    "vocab": [
+      {
+        "word": "agenda",
+        "meaning": "n. 議程、會議討論事項",
+        "collocation": "a clear agenda / on the agenda / set the agenda",
+        "example": "The first item on the agenda is next month's budget."
+      },
+      {
+        "word": "attend",
+        "meaning": "v. 參加、出席（直接接受詞，不加 to）",
+        "collocation": "attend a meeting / attend a conference",
+        "example": "I have to attend three meetings this afternoon."
+      },
+      {
+        "word": "run over",
+        "meaning": "phr. v. 超過預定時間",
+        "collocation": "the meeting ran over / run over by ten minutes",
+        "example": "Sorry I'm late. My last meeting ran over by twenty minutes."
+      },
+      {
+        "word": "go off topic",
+        "meaning": "phr. 離題",
+        "collocation": "go off topic / get back on topic",
+        "example": "We keep going off topic. Let's get back to the main issue."
+      },
+      {
+        "word": "get to the point",
+        "meaning": "phr. 講重點、切入正題",
+        "collocation": "get straight to the point",
+        "example": "We don't have much time, so I'll get straight to the point."
+      },
+      {
+        "word": "bring up",
+        "meaning": "phr. v. 提出（話題、問題）",
+        "collocation": "bring up an idea / bring up an issue",
+        "example": "I'd like to bring up an issue that several customers have mentioned."
+      },
+      {
+        "word": "interrupt",
+        "meaning": "v. 打斷、插話",
+        "collocation": "sorry to interrupt / interrupt someone",
+        "example": "Sorry to interrupt, but could you go back to the previous slide?"
+      },
+      {
+        "word": "clarify",
+        "meaning": "v. 釐清、說明清楚",
+        "collocation": "clarify a point / could you clarify...?",
+        "example": "Could you clarify what you mean by \"soon\"?"
+      },
+      {
+        "word": "on the same page",
+        "meaning": "phr. 有共識、理解一致",
+        "collocation": "be on the same page / get everyone on the same page",
+        "example": "Before we start, I want to make sure we're all on the same page."
+      },
+      {
+        "word": "action point",
+        "meaning": "n. 待辦事項（會議後要執行的工作）",
+        "collocation": "agree on action points / list the action points",
+        "example": "Let's go through the action points before we finish."
+      },
+      {
+        "word": "deadline",
+        "meaning": "n. 截止期限",
+        "collocation": "meet a deadline / miss a deadline / a tight deadline",
+        "example": "We need two more people if we want to meet the deadline."
+      },
+      {
+        "word": "follow up on",
+        "meaning": "phr. v. 後續追蹤、跟進",
+        "collocation": "follow up on a task / follow up with someone",
+        "example": "I'll follow up on this with the sales team tomorrow."
+      }
+    ]
   }
 ]
